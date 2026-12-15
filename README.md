@@ -8,7 +8,7 @@ I started this project to strengthen my problem-solving skills, explore how thin
 
 ---
 
-# What I'm Working On
+## What I'm Working On
 
 - Python — financial calculations, business logic and unit testing.
 - APIs — REST, HTTP methods and request validation.
@@ -16,7 +16,7 @@ I started this project to strengthen my problem-solving skills, explore how thin
 - JavaScript — promises, async/await and the event loop.
 - Web Development — browser behaviour and application performance.
 
-# How I Learn
+## How I Learn
 
 - Understand the problem before writing code.
 - Start with a simple solution.
@@ -24,7 +24,7 @@ I started this project to strengthen my problem-solving skills, explore how thin
 - Learn from mistakes and improve.
 - Use AI as a learning and review tool, not a replacement for understanding.
 
-# Current Focus
+## Current Focus
 
 Python, financial calculations and unit testing.
 
@@ -32,7 +32,7 @@ This is an ongoing learning project. I'll add more exercises and notes as I go.
 
 All financial examples are for learning purposes only.
 
-# Folder Strcture 
+## Folder Strcture 
 ```
 software-engineering-fundamentals-lab/
 ├── README.md
