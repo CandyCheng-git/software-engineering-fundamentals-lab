@@ -43,14 +43,9 @@ software-engineering-fundamentals-lab/
 └── 01-financial-calculations/
     ├── README.md
     ├── requirements.md
-    ├── threshold_calculator.py
-    ├── progressive_calculator.py
-    ├── percentage_levy.py
-    ├── lessons_learned.md
-    │
-    └── tests/
-        ├── test_threshold.py
-        └── test_progressive.py
+    ├── reflection.md
+    ├── solution.py
+    └── tests test_solution.py
 ├── 02-api-fundamentals/
 ├── 03-data-persistence-and-sql/
 ├── 04-javascript-fundamentals/
