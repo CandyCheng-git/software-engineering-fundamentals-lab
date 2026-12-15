@@ -12,4 +12,6 @@
 
 [15 topics summarised](REVIEW.md). Calculation examples, SQL, and JavaScript were checked. Python explanations were checked against documentation; Python snippets were not run.
 
+[Tax exercise solutions](tax_exercises.py) were run with the bundled Python runtime. All 21 checks passed, covering the contributions threshold and cap, income tax bracket boundaries, fractional income, and the levy on the full salary. These use the simplified rules in [TAX_EXERCISES.md](TAX_EXERCISES.md). The shell's default `python` command currently points to a Windows app alias rather than a working interpreter.
+
 Keep future additions short: one concept, one explanation, one useful example.

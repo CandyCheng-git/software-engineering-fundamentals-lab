@@ -8,7 +8,9 @@ Open [REVIEW.md](REVIEW.md) for 15 short answers covering calculation logic, Pyt
 
 Open [TAX_EXERCISES.md](TAX_EXERCISES.md) for three short questions using simplified interview assumptions: contributions tax, progressive income tax, and a levy follow-up. Includes typed function signatures and the five-bracket exercise table.
 
-**Status:** reference explanations are written. Verification details and limits are recorded in [ROADMAP.md](ROADMAP.md). This repository is a reference guide; it does not contain a calculator application or an automated test suite.
+The solutions are in [tax_exercises.py](tax_exercises.py): one function per question in a single file, so question 3 can reuse question 2. Run the worked examples with `python tax_exercises.py`.
+
+**Status:** reference explanations and tax exercise solutions are written. Verification details and limits are recorded in [ROADMAP.md](ROADMAP.md). This repository is a reference guide with runnable examples; it does not contain a calculator application or an automated test suite.
 
 ## Direction
 
