@@ -21,4 +21,9 @@ software-engineering-fundamentals-lab/
     └── tests/
         ├── test_threshold.py
         └── test_progressive.py
+├── 02-api-fundamentals/
+├── 03-data-persistence-and-sql/
+├── 04-javascript-fundamentals/
+└── 05-web-fundamentals/
+
 ```
