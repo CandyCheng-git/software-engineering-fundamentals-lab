@@ -10,6 +10,8 @@ Open [TAX_EXERCISES.md](TAX_EXERCISES.md) for three short questions using simpli
 
 The solutions are in [tax_exercises.py](tax_exercises.py): one function per question in a single file, so question 3 can reuse question 2. Run the worked examples with `python tax_exercises.py`.
 
+Read [Tax code explained simply](TAX_EXPLANATION.md) for simple explanations of each calculation and a worked progressive tax example.
+
 **Status:** reference explanations and tax exercise solutions are written. Verification details and limits are recorded in [ROADMAP.md](ROADMAP.md). This repository is a reference guide with runnable examples; it does not contain a calculator application or an automated test suite.
 
 ## Direction
