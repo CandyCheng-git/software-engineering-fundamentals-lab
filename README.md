@@ -16,9 +16,9 @@ software-engineering-fundamentals-lab/
     ├── threshold_calculator.py
     ├── progressive_calculator.py
     ├── percentage_levy.py
-```
     ├── lessons_learned.md
     │
     └── tests/
         ├── test_threshold.py
         └── test_progressive.py
+```
