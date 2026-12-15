@@ -40,7 +40,7 @@ For this example: **synchronous code → Promise microtask → timer callback**.
 With Node.js installed, run [javascript_delay_exercises.js](javascript_delay_exercises.js) from the project root:
 
 ```text
-node javascript_delay_exercises.js
+node notes/05-javascript/javascript_delay_exercises.js
 ```
 
 Expected output:
@@ -54,7 +54,7 @@ Expected output:
 
 ## Related Topics
 
-In [REVIEW.md](REVIEW.md), the most directly related topics are **A09: Event loop** and **A10: async / await**. **A13: Frontend performance** is a related extension.
+In [REVIEW.md](../../REVIEW.md), the most directly related topics are **A09: Event loop** and **A10: async / await**. **A13: Frontend performance** is a related extension.
 
 | REVIEW ID | Topic | Connection to This Exercise |
 | --- | --- | --- |

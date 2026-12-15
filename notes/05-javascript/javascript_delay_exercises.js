@@ -1,5 +1,5 @@
 // Question 1: Predict the output order. See JAVASCRIPT_DELAY_EXERCISES.md.
-// Run with: node javascript_delay_exercises.js
+// From the project root: node notes/05-javascript/javascript_delay_exercises.js
 
 console.log(1);
 

@@ -2,7 +2,7 @@
 
 Amounts are assumed to be non-negative. These are exercise calculations,
 not a calculator for current Australian tax rules.
-Run the examples with: python tax_exercises.py
+From the project root: python notes/01-calculations/tax_exercises.py
 """
 
 

@@ -78,8 +78,10 @@ For a $60,000 salary: `$8,520 + $60,000 × 2% = $9,720`.
 
 ## Run the examples
 
+From the project root:
+
 ```text
-python tax_exercises.py
+python notes/01-calculations/tax_exercises.py
 ```
 
 The three examples print $1,500.00, $8,520.00, and $9,720.00. The examples under `if __name__ == "__main__":` run when the file is executed directly.
