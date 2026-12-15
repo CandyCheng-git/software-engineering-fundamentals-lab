@@ -22,7 +22,6 @@ I started this project to strengthen my problem-solving skills, explore how thin
 - Start with a simple solution.
 - Test different scenarios and edge cases.
 - Learn from mistakes and improve.
-- Use AI as a learning and review tool, not a replacement for understanding.
 
 ## Current Focus
 
