@@ -36,9 +36,6 @@ All financial examples are for learning purposes only.
 software-engineering-fundamentals-lab/
 ├── README.md
 ├── ROADMAP.md
-├── LEARNING_LOG.md
-├── LICENSE
-├── .gitignore
 │
 └── 01-financial-calculations/
     ├── README.md
