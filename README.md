@@ -2,6 +2,7 @@
 A hands-on engineering lab focused on financial calculations, business logic, Python, JavaScript, SQL, web fundamentals and test-driven problem-solving.
 
 # Folder Strcture 
+```
 software-engineering-fundamentals-lab/
 ├── README.md
 ├── ROADMAP.md
@@ -15,6 +16,7 @@ software-engineering-fundamentals-lab/
     ├── threshold_calculator.py
     ├── progressive_calculator.py
     ├── percentage_levy.py
+```
     ├── lessons_learned.md
     │
     └── tests/
