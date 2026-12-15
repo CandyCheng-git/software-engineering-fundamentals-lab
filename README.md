@@ -1,55 +1,68 @@
 # Software Engineering Fundamentals Lab
 
-A personal learning space where I revisit software engineering fundamentals through small, practical coding exercises. This hands-on engineering lab focused on financial calculations, business logic, Python, JavaScript, SQL, web fundamentals and test-driven problem-solving.
+## About This Repository
 
----
+After my recent technical interviews, I realised that there are some fundamental concepts I need to revisit and strengthen.
 
-I started this project to strengthen my problem-solving skills, explore how things work behind the scenes, and write code that is simple, reliable and easy to understand.
+I created this repository to reflect on my mistakes, improve my problem-solving skills, and rebuild my ability to solve technical problems independently.
 
----
+## My Learning Approach
 
-## What I'm Working On
+For each problem, I plan to:
 
-- Python — financial calculations, business logic and unit testing.
-- APIs — REST, HTTP methods and request validation.
-- SQL & Data Storage — queries, relationships and data persistence.
-- JavaScript — promises, async/await and the event loop.
-- Web Development — browser behaviour and application performance.
+1. Recall the questions and my original answers.
+2. Identify and clarify the requirements.
+3. Understand the business rules.
+4. Break down the full scenario, including inputs, outputs and business logic.
+5. Identify my mistakes and areas for improvement.
+6. Develop a solution independently.
+7. Test the solution, including boundary and edge cases.
+8. Document what I have learned.
 
-## How I Learn
+## Learning Topics
 
-- Understand the problem before writing code.
-- Start with a simple solution.
-- Test different scenarios and edge cases.
-- Learn from mistakes and improve.
+- [ ] Financial Calculations
+  - Threshold and cap calculations
+  - Progressive tax and levy calculations
+- [ ] API Fundamentals
+- [ ] Data Persistence and SQL
+- [ ] JavaScript Fundamentals
+- [ ] Web Fundamentals
 
-## Current Focus
+## Repository Structure
 
-Python, financial calculations and unit testing.
-
-This is an ongoing learning project. I'll add more exercises and notes as I go.
-
-All financial examples are for learning purposes only.
-
-## Folder Strcture 
-```
+```text
 software-engineering-fundamentals-lab/
 ├── README.md
 ├── ROADMAP.md
-│
-└── 01-financial-calculations/
-    ├── README.md
-    ├── requirements.md
-    ├── reflection.md
-    ├── solution.py
-    └── tests test_solution.py
+├── 01-financial-calculations/
+│   ├── README.md
+│   ├── 01-threshold-and-cap/
+│   │   ├── README.md
+│   │   ├── requirements.md
+│   │   ├── reflection.md
+│   │   ├── solution.py
+│   │   └── tests/
+│   │       └── test_solution.py
+│   └── 02-progressive-tax-and-levy/
+│       ├── README.md
+│       ├── requirements.md
+│       ├── reflection.md
+│       ├── solution.py
+│       └── tests/
+│           └── test_solution.py
 ├── 02-api-fundamentals/
 ├── 03-data-persistence-and-sql/
 ├── 04-javascript-fundamentals/
 └── 05-web-fundamentals/
-
 ```
 
+## Roadmap
 
+See [ROADMAP.md](ROADMAP.md) for my learning plan and progress.
 
+## My Goal
 
+My goal is not just to get the correct answer, but to understand why the solution works, explain my reasoning clearly, and apply the same knowledge to different problems.
+
+This is an ongoing personal learning project. The exercises use original practice scenarios inspired by the concepts I want to improve.
