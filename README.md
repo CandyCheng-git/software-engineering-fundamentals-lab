@@ -12,7 +12,9 @@ The solutions are in [tax_exercises.py](tax_exercises.py): one function per ques
 
 Read [Tax code explained simply](TAX_EXPLANATION.md) for simple explanations of each calculation and a worked progressive tax example.
 
-**Status:** reference explanations and tax exercise solutions are written. Verification details and limits are recorded in [ROADMAP.md](ROADMAP.md). This repository is a reference guide with runnable examples; it does not contain a calculator application or an automated test suite.
+Open [JavaScript Delay Exercises](JAVASCRIPT_DELAY_EXERCISES.md) for the `console.log` ordering question, its answer, and an explanation of synchronous code, Promise microtasks, and timers. Run the example with `node javascript_delay_exercises.js`.
+
+**Status:** reference explanations, tax exercise solutions, and the JavaScript delay exercise are written. Verification details and limits are recorded in [ROADMAP.md](ROADMAP.md). This repository is a reference guide with runnable examples; it does not contain a calculator application or an automated test suite.
 
 ## Direction
 

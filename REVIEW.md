@@ -35,4 +35,6 @@ Promise.resolve().then(() => console.log(3));
 console.log(4);
 ```
 
+See [JavaScript Delay Exercises](JAVASCRIPT_DELAY_EXERCISES.md) for the question, its answer, an explanation, and a runnable example.
+
 References: [Python Decimal](https://docs.python.org/3/library/decimal.html), [HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status), [SQL joins](https://www.postgresql.org/docs/current/queries-table-expressions.html#QUERIES-JOIN), [JavaScript execution](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model).
