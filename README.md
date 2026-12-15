@@ -12,9 +12,11 @@ The solutions are in [tax_exercises.py](notes/01-calculations/tax_exercises.py):
 
 Read [Tax code explained simply](notes/01-calculations/TAX_EXPLANATION.md) for simple explanations of each calculation and a worked progressive tax example.
 
+Read [A03 Float precision](notes/02-python-numbers/A03-float-precision.md) and [A04 Rounding and tolerance comparison](notes/02-python-numbers/A04-rounding.md) for `0.1 + 0.2`, Decimal string inputs, `quantize`, and `isclose`. A04 also explains why `round(2.675, 2)` returns `2.67`. The runnable example reuses tax Q1; from the project root, run `python notes/02-python-numbers/python_numbers_examples.py`.
+
 Open [JavaScript Delay Exercises](notes/05-javascript/JAVASCRIPT_DELAY_EXERCISES.md) for the `console.log` ordering question, its answer, and an explanation of synchronous code, Promise microtasks, and timers. From the project root, run `node notes/05-javascript/javascript_delay_exercises.js`.
 
-**Status:** reference explanations, tax exercise solutions, and the JavaScript delay exercise are written. Verification details and limits are recorded in [ROADMAP.md](ROADMAP.md). This repository is a reference guide with runnable examples; it does not contain a calculator application or an automated test suite.
+**Status:** reference explanations, tax exercise solutions, A03 + A04 notes and examples, and the JavaScript delay exercise are written. Verification details and limits are recorded in [ROADMAP.md](ROADMAP.md). This repository is a reference guide with runnable examples; it does not contain a calculator application or an automated test suite.
 
 ## Notes folders
 
