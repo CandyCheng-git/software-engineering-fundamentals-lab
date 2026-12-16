@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96">
+  <rect width="560" height="96" rx="12" fill="#dfeaf2"/>
+  <g font-family="sans-serif" font-size="22" fill="#253440" text-anchor="middle">
+    <text x="70" y="57">HTML</text><text x="210" y="57">CSS</text>
+    <text x="350" y="57">JS</text><text x="490" y="57">API</text>
+  </g>
+</svg>

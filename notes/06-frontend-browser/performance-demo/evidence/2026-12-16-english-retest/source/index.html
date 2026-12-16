@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A13 列表效能練習</title>
+<style>
+  * { box-sizing: border-box; }
+  body { max-width: 1100px; margin: 24px auto; padding: 0 24px; font: 16px/1.5 system-ui, sans-serif; color: #253440; background: #f7f8fa; }
+  h1 { font-size: 26px; margin-bottom: 8px; }
+  button { font: inherit; margin: 3px; padding: 7px 10px; cursor: pointer; }
+  button:disabled { cursor: wait; }
+  table { width: 100%; border-collapse: collapse; background: white; }
+  th, td { padding: 7px 9px; border: 1px solid #cbd5df; text-align: left; }
+  pre { white-space: pre-wrap; overflow-wrap: anywhere; background: white; padding: 12px; border: 1px solid #cbd5df; }
+  #viewport { height: 384px; overflow-y: auto; border: 1px solid #aab9c8; background: white; position: relative; }
+  #layer { position: relative; }
+  .order-row { height: 32px; padding: 4px 10px; border-bottom: 1px solid #e1e6eb; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .windowed .order-row { position: absolute; left: 0; right: 0; }
+  #status { min-height: 24px; }
+</style>
+<h1>A13 列表效能練習</h1>
+<p>同一組 10,000 張假訂單，比較下載幾多資料，同實際建立幾多行。時間量到強制 layout 完成，未包括 paint。</p>
+<div>
+  <button id="all" data-mode="all">全部下載＋全部行</button>
+  <button id="client-page" data-mode="client-page">全部下載＋前端 50 行</button>
+  <button id="server-page" data-mode="server-page">API 分頁 50 行</button>
+  <button id="virtual" data-mode="virtual">全部下載＋虛擬化</button>
+</div>
+<div>
+  <button id="compare">比較：暖身 1 輪＋量度 5 輪</button>
+  <button id="save" disabled>儲存結果到本機檔案</button>
+</div>
+<p id="status" role="status">未開始。比較期間請保持此分頁喺前景。</p>
+<h2>每個版本嘅中位數</h2>
+<table>
+  <thead><tr><th>版本</th><th>JSON body bytes</th><th>下載行數</th><th>DOM 行數</th><th>取 body ms</th><th>parse ms</th><th>DOM＋layout ms</th><th>開始至 layout ms</th></tr></thead>
+  <tbody id="summary"></tbody>
+</table>
+<h2>目前列表</h2>
+<p id="list-info">未載入</p>
+<div>
+  <button id="previous" disabled>上一頁</button><button id="next" disabled>下一頁</button>
+  <button id="top" disabled>捲到頂</button><button id="middle" disabled>捲到中間</button><button id="bottom" disabled>捲到底</button>
+</div>
+<pre id="current">未有讀值</pre>
+<div id="viewport" tabindex="0" aria-label="訂單列表，可用方向鍵或 Page Down 捲動">
+  <div id="layer" role="list"></div>
+</div>
+<h2>功能檢查</h2>
+<pre id="checks">[]</pre>
+<details><summary>量度條件同環境</summary><pre id="environment"></pre></details>
+<script src="performance-demo.js"></script>
+</html>

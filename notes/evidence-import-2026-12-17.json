@@ -1,0 +1,604 @@
+{
+  "action": "Local copy of existing A11-A14 evidence; not a new browser test",
+  "copiedAtUtc": "2026-12-16T19:57:52.917Z",
+  "recordedTimezone": "Australia/Sydney",
+  "recordedLocalDates": [
+    "2026-12-16",
+    "2026-12-17"
+  ],
+  "screenshots": {
+    "A11": 13,
+    "A12": 2,
+    "A13": 9,
+    "A14": 8,
+    "total": 32
+  },
+  "files": [
+    {
+      "file": "notes/04-database/evidence/2026-12-16-english-retest/01-complete-run-record.jpg",
+      "bytes": 150363,
+      "sha256": "05ae877e93e3c1ca7470e9516bbc77f1e6c1a8112cf4bd5991565cac7308f063"
+    },
+    {
+      "file": "notes/04-database/evidence/2026-12-16-english-retest/02-raw-stdout.jpg",
+      "bytes": 66399,
+      "sha256": "cfc8b4d3451d6a0a1e3d85bc5a4e45e638f8cdce9fef9778b9e1b32b8d02c6bd"
+    },
+    {
+      "file": "notes/04-database/evidence/2026-12-16-english-retest/capture-run.cjs",
+      "bytes": 4409,
+      "sha256": "e385edcc7bec9fa1dcb9e12ac25f297bd094cbd90fe8a64f2748d401b0165097"
+    },
+    {
+      "file": "notes/04-database/evidence/2026-12-16-english-retest/run-record.json",
+      "bytes": 1993,
+      "sha256": "3ea8a6c491be157ae68c0bb7d0a2b517425456d2d61595b955332c1fad84ecd3"
+    },
+    {
+      "file": "notes/04-database/evidence/2026-12-16-english-retest/run-transcript.txt",
+      "bytes": 1218,
+      "sha256": "24d563974895589c9f0a51c01904605c9bb3468f64c335ce2d5d0c9c78741724"
+    },
+    {
+      "file": "notes/04-database/evidence/2026-12-16-english-retest/screenshots.json",
+      "bytes": 1529,
+      "sha256": "f75a0fbfb314a8b0ff7c75887e138731a76f5f44f2caf6c3821ce84f86308934"
+    },
+    {
+      "file": "notes/04-database/evidence/2026-12-16-english-retest/source/n_plus_one_examples.py",
+      "bytes": 3043,
+      "sha256": "6b17dbe4a469facbb741e0268c53ae6cc9a75b41d548751106c93e79d53eff85"
+    },
+    {
+      "file": "notes/04-database/evidence/2026-12-16-english-retest/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "notes/04-database/evidence/2026-12-16-english-retest/stdout.txt",
+      "bytes": 337,
+      "sha256": "464d653d06c32e91675f226a77449ba7e79ea08f102bd60eb62a348306d90797"
+    },
+    {
+      "file": "notes/04-database/evidence/2026-12-16-english-retest/view-output.cjs",
+      "bytes": 1093,
+      "sha256": "2d34280b127cefef463a44ed968532ca1a803851251c2af49beb3072e187cd1c"
+    },
+    {
+      "file": "notes/06-frontend-browser/storage-demo/evidence/2026-12-16-english-retest/01-a-existing-local-value.jpg",
+      "bytes": 93029,
+      "sha256": "21ba1a232eb87707b518b1d4712015ddce376805e6d0e510f4f8b4c02b4d160c"
+    },
+    {
+      "file": "notes/06-frontend-browser/storage-demo/evidence/2026-12-16-english-retest/02-a-seed.jpg",
+      "bytes": 91557,
+      "sha256": "d1d24dfd67c8a2278c6a366ce9f4ebb9878babc3720a1c43360de0d573cd27f3"
+    },
+    {
+      "file": "notes/06-frontend-browser/storage-demo/evidence/2026-12-16-english-retest/03-a-after-reload.jpg",
+      "bytes": 92015,
+      "sha256": "3ef5f6beba82692b89de1c680074a00840fc44b20d3490d22016be40c3a70e2c"
+    },
+    {
+      "file": "notes/06-frontend-browser/storage-demo/evidence/2026-12-16-english-retest/04-b-new-noopener-tab.jpg",
+      "bytes": 93604,
+      "sha256": "f059749e46ece07b7ef1380d4d36973cb595b7cfa27268b79dae8bc3018df886"
+    },
+    {
+      "file": "notes/06-frontend-browser/storage-demo/evidence/2026-12-16-english-retest/05-b-session-two.jpg",
+      "bytes": 93518,
+      "sha256": "e36168277ebe2b632a1f85a44ccfa478857c8e8d579a0791712145ce4cd18242"
+    },
+    {
+      "file": "notes/06-frontend-browser/storage-demo/evidence/2026-12-16-english-retest/06-b-local-light.jpg",
+      "bytes": 93665,
+      "sha256": "104333132fe870da928110183de1897c8891fc9581d4d72d0031942d5ae4416e"
+    },
+    {
+      "file": "notes/06-frontend-browser/storage-demo/evidence/2026-12-16-english-retest/07-a-stale-display.jpg",
+      "bytes": 92886,
+      "sha256": "de6982869218ab0961677f2e90377c85682a9e805a971b93963e1b3c42bcd9ee"
+    },
+    {
+      "file": "notes/06-frontend-browser/storage-demo/evidence/2026-12-16-english-retest/08-a-storage-event-detail.jpg",
+      "bytes": 81649,
+      "sha256": "e1df5016d619e23c94c3f1bdcdbc3718532f195abeb7b7ad2553b604b3ebef63"
+    },
+    {
+      "file": "notes/06-frontend-browser/storage-demo/evidence/2026-12-16-english-retest/09-a-read-shared-local.jpg",
+      "bytes": 96597,
+      "sha256": "be6e3ea75bdf06fb911d044964d89e1da05ce051401a247fcb9ab3d8af5be29a"
+    },
+    {
+      "file": "notes/06-frontend-browser/storage-demo/evidence/2026-12-16-english-retest/10-b-after-closing-a.jpg",
+      "bytes": 91536,
+      "sha256": "cdf116137d8bb904ebda53373210be48f12bf2099a9b7862bcf8bb3482d58f7e"
+    },
+    {
+      "file": "notes/06-frontend-browser/storage-demo/evidence/2026-12-16-english-retest/11-c-new-after-closing-a-b.jpg",
+      "bytes": 92805,
+      "sha256": "a2187787af7cde86d37dbd337a6178d9787bdc0263a21b7038849deeb8cfa252"
+    },
+    {
+      "file": "notes/06-frontend-browser/storage-demo/evidence/2026-12-16-english-retest/12-b-restored-closed-tab.jpg",
+      "bytes": 94243,
+      "sha256": "370030fc7921973ae7cb266c276ae22df406e28087795ec4b0e061d1d4f71e56"
+    },
+    {
+      "file": "notes/06-frontend-browser/storage-demo/evidence/2026-12-16-english-retest/13-browser-environment.jpg",
+      "bytes": 85780,
+      "sha256": "46e84ac3560712652b65a5a7e4178141edd435b2164c822ee5fffa47409a63b0"
+    },
+    {
+      "file": "notes/06-frontend-browser/storage-demo/evidence/2026-12-16-english-retest/environment.json",
+      "bytes": 438,
+      "sha256": "19a454d1c62bdf6ea81d68eeb74943a781f6ec6a44a950e4dfb424b6250162b1"
+    },
+    {
+      "file": "notes/06-frontend-browser/storage-demo/evidence/2026-12-16-english-retest/observations.json",
+      "bytes": 10378,
+      "sha256": "88544c6a7c2b977394c17ed8094ebec728cc6dd4e2cd4d66b619b542c28cd414"
+    },
+    {
+      "file": "notes/06-frontend-browser/storage-demo/evidence/2026-12-16-english-retest/source/index.en.html",
+      "bytes": 1877,
+      "sha256": "27437e07ec317f332685b69878bfe604724fbf86eb0a6c357495dfe9badbd17f"
+    },
+    {
+      "file": "notes/06-frontend-browser/storage-demo/evidence/2026-12-16-english-retest/source/server.js",
+      "bytes": 1033,
+      "sha256": "c668b36eccd55552b949de82755552b8d69426a6c87b6368423caf99afdca89d"
+    },
+    {
+      "file": "notes/06-frontend-browser/storage-demo/evidence/2026-12-16-english-retest/source/storage-demo.js",
+      "bytes": 3194,
+      "sha256": "a742bb7e642795487fabd46a2dc562764ff6ba906aa50baac3a164f52bcf082d"
+    },
+    {
+      "file": "notes/06-frontend-browser/storage-demo/index.en.html",
+      "bytes": 1877,
+      "sha256": "27437e07ec317f332685b69878bfe604724fbf86eb0a6c357495dfe9badbd17f"
+    },
+    {
+      "file": "notes/06-frontend-browser/storage-demo/results-2026-12-16.json",
+      "bytes": 2961,
+      "sha256": "117f518d0a0f04a1ccc1cdbfd4bef543b513d5f36e57d6d329a930b069a191f1"
+    },
+    {
+      "file": "notes/06-frontend-browser/storage-demo/server.js",
+      "bytes": 1033,
+      "sha256": "c668b36eccd55552b949de82755552b8d69426a6c87b6368423caf99afdca89d"
+    },
+    {
+      "file": "notes/06-frontend-browser/storage-demo/storage-demo.js",
+      "bytes": 3194,
+      "sha256": "a742bb7e642795487fabd46a2dc562764ff6ba906aa50baac3a164f52bcf082d"
+    },
+    {
+      "file": "notes/06-frontend-browser/performance-demo/evidence/2026-12-16-english-retest/01-five-round-comparison.jpg",
+      "bytes": 121529,
+      "sha256": "5a5c93eb754ae1ffd0960d8973e8e05e8fa00c6e33c24ff30ea981defbd416de"
+    },
+    {
+      "file": "notes/06-frontend-browser/performance-demo/evidence/2026-12-16-english-retest/02-before-all-rows.png",
+      "bytes": 302639,
+      "sha256": "76d8cfb3641e2376a5c9f975a8ce736b439ce590a98e4a4457dc7b0149878791"
+    },
+    {
+      "file": "notes/06-frontend-browser/performance-demo/evidence/2026-12-16-english-retest/03-client-page-initial.png",
+      "bytes": 270824,
+      "sha256": "706d15b2881e3b90ae40903e2ade24b6c57993b2829e5c4e2b10d91e271713ea"
+    },
+    {
+      "file": "notes/06-frontend-browser/performance-demo/evidence/2026-12-16-english-retest/04-client-page-returned.png",
+      "bytes": 396488,
+      "sha256": "7fc27adcfe33cf858fcd781fe8a0823e266fbcc199e371acc639335359d68c93"
+    },
+    {
+      "file": "notes/06-frontend-browser/performance-demo/evidence/2026-12-16-english-retest/05-api-page.png",
+      "bytes": 394862,
+      "sha256": "f63786d732430acdb1269b22ade718ed5876e21c345cbc3a921661273fc4f2ce"
+    },
+    {
+      "file": "notes/06-frontend-browser/performance-demo/evidence/2026-12-16-english-retest/06-virtual-top.png",
+      "bytes": 484404,
+      "sha256": "d4954f6bc8e303220fb9e37893ddee30e2a04e224de22fe104aa86ebc240a5e3"
+    },
+    {
+      "file": "notes/06-frontend-browser/performance-demo/evidence/2026-12-16-english-retest/07-virtual-middle.png",
+      "bytes": 489590,
+      "sha256": "7187137b65c3ddd2cd43d3a7f92a0c36c64fb68481cfcd1974409e6cdd1b1334"
+    },
+    {
+      "file": "notes/06-frontend-browser/performance-demo/evidence/2026-12-16-english-retest/08-virtual-bottom.png",
+      "bytes": 536703,
+      "sha256": "711308dd6ca4c75765c0db4e1365d3fdf9b61d1c1b2521d3cb2627158ceaa69e"
+    },
+    {
+      "file": "notes/06-frontend-browser/performance-demo/evidence/2026-12-16-english-retest/09-final-checks-environment.png",
+      "bytes": 770355,
+      "sha256": "60c78fd03c8468ab953c2c47f1c7dce286ccd1531783286210a8c17932ed386c"
+    },
+    {
+      "file": "notes/06-frontend-browser/performance-demo/evidence/2026-12-16-english-retest/results.json",
+      "bytes": 20643,
+      "sha256": "edc9a21fd179981e726ef41d1d4cf6e2487f3fc63820ecea7cc37982eb8a19d9"
+    },
+    {
+      "file": "notes/06-frontend-browser/performance-demo/evidence/2026-12-16-english-retest/run-record.json",
+      "bytes": 3387,
+      "sha256": "e11b5d03a9bee9ba1193577402bf6e26f1d56e33d3be1e0dd2bc8bc727646bee"
+    },
+    {
+      "file": "notes/06-frontend-browser/performance-demo/evidence/2026-12-16-english-retest/screenshots.json",
+      "bytes": 7015,
+      "sha256": "c081bdc5ede537514500d8ea6a724a8d2933522bdb4cc818e8add30e447205f2"
+    },
+    {
+      "file": "notes/06-frontend-browser/performance-demo/evidence/2026-12-16-english-retest/source/index.en.html",
+      "bytes": 2896,
+      "sha256": "c9839fc9096bf8b0423c61d9bf2df7378aa80a014acb94ce2985c76f2bb77342"
+    },
+    {
+      "file": "notes/06-frontend-browser/performance-demo/evidence/2026-12-16-english-retest/source/index.html",
+      "bytes": 2862,
+      "sha256": "0ac8727743613c0c5027f4515a394499c74be817b31056bc4f645828f7ec4c76"
+    },
+    {
+      "file": "notes/06-frontend-browser/performance-demo/evidence/2026-12-16-english-retest/source/performance-demo.js",
+      "bytes": 11939,
+      "sha256": "55e2ff7e33e1e3f89c230a5eed5ec2945846e1ea484ca0460eef708990d3f91e"
+    },
+    {
+      "file": "notes/06-frontend-browser/performance-demo/evidence/2026-12-16-english-retest/source/server.js",
+      "bytes": 3252,
+      "sha256": "f3c8951cbca56b9399b5ee61fed0b15a3ccc614a3bb12be8b2fa0bde16570136"
+    },
+    {
+      "file": "notes/06-frontend-browser/performance-demo/index.en.html",
+      "bytes": 2896,
+      "sha256": "c9839fc9096bf8b0423c61d9bf2df7378aa80a014acb94ce2985c76f2bb77342"
+    },
+    {
+      "file": "notes/06-frontend-browser/performance-demo/performance-demo.js",
+      "bytes": 11939,
+      "sha256": "55e2ff7e33e1e3f89c230a5eed5ec2945846e1ea484ca0460eef708990d3f91e"
+    },
+    {
+      "file": "notes/06-frontend-browser/performance-demo/results-2026-12-16T06-05-08-297Z.json",
+      "bytes": 16781,
+      "sha256": "4ba147a50d8bfa82550c33c22acea738b063ac84f1f8816a6570138fd1b5d707"
+    },
+    {
+      "file": "notes/06-frontend-browser/performance-demo/results-2026-12-16T11-55-13-246Z.json",
+      "bytes": 14727,
+      "sha256": "52fbb7cc62399c373aaa7e165cdb9535e816e1301546b8d830e54446076bb507"
+    },
+    {
+      "file": "notes/06-frontend-browser/performance-demo/results-2026-12-16T12-04-57-205Z.json",
+      "bytes": 20643,
+      "sha256": "edc9a21fd179981e726ef41d1d4cf6e2487f3fc63820ecea7cc37982eb8a19d9"
+    },
+    {
+      "file": "notes/06-frontend-browser/performance-demo/server.js",
+      "bytes": 3252,
+      "sha256": "f3c8951cbca56b9399b5ee61fed0b15a3ccc614a3bb12be8b2fa0bde16570136"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/app.js",
+      "bytes": 5826,
+      "sha256": "20db92e1c47e3f6f490ce02bad3a129d8eaae4fa3f68f8679b52ad55e42db99f"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/evidence/2026-12-16-english-retest/01-local-network-waterfall.jpg",
+      "bytes": 113787,
+      "sha256": "91d1149b2b5cbaa716ea3239900dcac04c5a8b8837f7426041c788647b812f8c"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/evidence/2026-12-16-english-retest/02-local-html-timing.jpg",
+      "bytes": 105076,
+      "sha256": "9fc691551f65901b2ea2ea1340cba9a66d21d25e885c66f03d1f8f6100bb87e9"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/evidence/2026-12-16-english-retest/03-local-api-timing.jpg",
+      "bytes": 105583,
+      "sha256": "0586e393540259fe584a48a503fdf1c7f18d6639c44d4f4384683801252e9cbb"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/evidence/2026-12-16-english-retest/04-local-english-page.jpg",
+      "bytes": 111581,
+      "sha256": "3c13720475414d5f96ccdb5d51504a5da08891d29dd6743088390170aa858d61"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/evidence/2026-12-16-english-retest/05-local-milestones.jpg",
+      "bytes": 107010,
+      "sha256": "2efbe740513fcaaef709b369fdb54c6ab301ec1428c3406d6a813a9f241bbab2"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/evidence/2026-12-16-english-retest/06-https-h3-waterfall.jpg",
+      "bytes": 137358,
+      "sha256": "4ff3ad8bf5e488f3f9bb39e3e6d05aca24f38407ebda7002633d690758ae0214"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/evidence/2026-12-16-english-retest/07-https-h3-timing.jpg",
+      "bytes": 112112,
+      "sha256": "45c04dce11b1bbf046ee954ce954a913d99d90fb06053f7913bae03db5b92c7a"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/evidence/2026-12-16-english-retest/08-https-english-page.jpg",
+      "bytes": 114645,
+      "sha256": "049df5f70f3956d4a9f99fb1dc964683b39b0c1e395486d5971ec23e07b65487"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/evidence/2026-12-16-english-retest/https-iana.har",
+      "bytes": 3230965,
+      "sha256": "7ecd74ad9c217a0b7e481d6849cce15357a74f2a4823e7e3b80811e4a034263c"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/evidence/2026-12-16-english-retest/local-network.har",
+      "bytes": 30268,
+      "sha256": "77e7f2e3de0def8d5eca8bac6f6ba14ec2b1cee901493b9d09868d35c31dce06"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/evidence/2026-12-16-english-retest/local-results.json",
+      "bytes": 4449,
+      "sha256": "11fe1ac33226d95cea79f23fc5bd70d7966383bcc181d0ef69ae19532e0ed3e7"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/evidence/2026-12-16-english-retest/run-record.json",
+      "bytes": 5668,
+      "sha256": "454f66677c9bbb1b683a42692e2111c124d59a4a8b4c99dc5d44beee61fe6305"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/evidence/2026-12-16-english-retest/screenshots.json",
+      "bytes": 3245,
+      "sha256": "6301c0f492cd7451e9d4ad599a554332a36e107da7f0ce94a575a52cdbcbd907"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/evidence/2026-12-16-english-retest/source/app.js",
+      "bytes": 5826,
+      "sha256": "20db92e1c47e3f6f490ce02bad3a129d8eaae4fa3f68f8679b52ad55e42db99f"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/evidence/2026-12-16-english-retest/source/index.en.html",
+      "bytes": 1306,
+      "sha256": "90d8b76079b72d267d0d71ea93c045e7107bd1110b3ba7cdc9209dfaef6b3dd9"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/evidence/2026-12-16-english-retest/source/index.html",
+      "bytes": 1238,
+      "sha256": "738aa775a1e4a43dd26cfb159cc16b60e696b54dfec2425427ce94673a325e37"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/evidence/2026-12-16-english-retest/source/preview.svg",
+      "bytes": 372,
+      "sha256": "50662735ce4bf08f588d97c094a8f2d3d9c4e9a4f5cb0b76e4f44686caaaf6db"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/evidence/2026-12-16-english-retest/source/server.js",
+      "bytes": 2345,
+      "sha256": "1754b9103b44d35c644239066bb91816114e836e0e6a280cd606939d31eadadf"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/evidence/2026-12-16-english-retest/source/styles.css",
+      "bytes": 514,
+      "sha256": "6c099ff04d933242e81aa07bff6f4e5d5553f69bd954169fa18bdd9a4e93b6ba"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/evidence/2026-12-16-english-retest/ui-observations.json",
+      "bytes": 1997,
+      "sha256": "43fe42014c938f47003fb4e2f769f89d1a50e5e9832f32f5c8fb2c8b82e6d462"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/example.com.har",
+      "bytes": 12827,
+      "sha256": "2a3ca0e59e970f842ff869dc602c86d97d7092fb37ca5b20387277fd5187cba7"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/https-devtools-observation.json",
+      "bytes": 2058,
+      "sha256": "3346ab78d1575e8b2d92fa108e8a0703208f5c2b54f1bedabb6570f8b2e7d601"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/index.en.html",
+      "bytes": 1306,
+      "sha256": "90d8b76079b72d267d0d71ea93c045e7107bd1110b3ba7cdc9209dfaef6b3dd9"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/local-network-2026-12-16.har",
+      "bytes": 38211,
+      "sha256": "472f00d159d0192571ced43a31ab88df59540fe3d932ad6372aae522cfd39292"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/preview.svg",
+      "bytes": 372,
+      "sha256": "50662735ce4bf08f588d97c094a8f2d3d9c4e9a4f5cb0b76e4f44686caaaf6db"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/results-2026-12-16T06-16-47-703Z.json",
+      "bytes": 4386,
+      "sha256": "0f6f4b7789d48da50b3d115abbf365ad1e2dff540d75cb01bcc8db2cff6f3486"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/results-2026-12-16T12-23-21-229Z.json",
+      "bytes": 4449,
+      "sha256": "11fe1ac33226d95cea79f23fc5bd70d7966383bcc181d0ef69ae19532e0ed3e7"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/server.js",
+      "bytes": 2345,
+      "sha256": "1754b9103b44d35c644239066bb91816114e836e0e6a280cd606939d31eadadf"
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/styles.css",
+      "bytes": 514,
+      "sha256": "6c099ff04d933242e81aa07bff6f4e5d5553f69bd954169fa18bdd9a4e93b6ba"
+    }
+  ],
+  "entryPointAliases": [
+    {
+      "file": "notes/06-frontend-browser/storage-demo/index.html",
+      "routes": [
+        "/",
+        "/index.html",
+        "/index.en.html"
+      ],
+      "reason": "One maintained HTML file; the recorded URL remains a server route alias."
+    },
+    {
+      "file": "notes/06-frontend-browser/performance-demo/index.html",
+      "routes": [
+        "/",
+        "/index.html",
+        "/index.en.html"
+      ],
+      "reason": "One maintained HTML file; the recorded URL remains a server route alias."
+    },
+    {
+      "file": "notes/06-frontend-browser/url-to-page-demo/index.html",
+      "routes": [
+        "/",
+        "/index.html",
+        "/index.en.html"
+      ],
+      "reason": "One maintained HTML file; the recorded URL remains a server route alias."
+    }
+  ],
+  "notes": "The files array records hashes and paths at the original import, not an inventory of current live files. Raw records retain original timestamps, working-directory paths and source snapshots. Live HTML entries were later consolidated into index.html; no archived source or test evidence was modified.",
+  "verification": {
+    "evidence": "All 84 copied files are byte-identical to their originals; 32 image hashes match recorded manifests",
+    "links": {
+      "markdownFiles": 14,
+      "linksChecked": 224,
+      "missingFiles": 0
+    },
+    "summaries": {
+      "a12QueryCounts": [
+        4,
+        1,
+        4,
+        2
+      ],
+      "a13FiveSampleMedians": {
+        "all": [
+          7.2,
+          5.3,
+          268.1,
+          286.4
+        ],
+        "client-page": [
+          12.7,
+          4.3,
+          1.9,
+          17.9
+        ],
+        "server-page": [
+          6.8,
+          0.1,
+          1.7,
+          8.8
+        ],
+        "virtual": [
+          13.1,
+          4.7,
+          0.9,
+          19.8
+        ]
+      },
+      "a13SampleCounts": {
+        "warmups": 4,
+        "comparison": 20,
+        "manual": 8,
+        "functionalChecks": 7
+      },
+      "a14LocalOriginOffsetMs": 3.10009765625,
+      "a14LocalLoadEndMs": 558.3,
+      "a14LocalOrdersDomUpdatedMs": 874.5,
+      "a14HttpsProtocol": "h3",
+      "a14HttpsHarDocumentTimeMs": 447.39100000370297
+    },
+    "checkoutSmokeCheck": {
+      "purpose": "Syntax and HTTP checks of copied checkout, not a new browser benchmark",
+      "startedAtUtc": "2026-12-16T19:59:27.876Z",
+      "finishedAtUtc": "2026-12-16T19:59:29.424Z",
+      "node": "v24.24.0",
+      "passed": [
+        "Six runtime JavaScript syntax checks",
+        "All three demos: entry points, static assets, no-store headers and missing-route 404",
+        "A13 full response and first/second page sizes and ID ranges",
+        "A14 three expected orders"
+      ],
+      "serversStopped": true
+    },
+    "scope": "Checks performed at the original import, before live-entry cleanup. See liveEntryPointCleanup for the current layout."
+  },
+  "liveEntryPointCleanup": {
+    "updatedAtUtc": "2026-12-16T22:04:24.514Z",
+    "removedDuplicateFiles": [
+      "notes/06-frontend-browser/storage-demo/index.en.html",
+      "notes/06-frontend-browser/performance-demo/index.en.html",
+      "notes/06-frontend-browser/url-to-page-demo/index.en.html"
+    ],
+    "maintainedEntries": [
+      "notes/06-frontend-browser/storage-demo/index.html",
+      "notes/06-frontend-browser/performance-demo/index.html",
+      "notes/06-frontend-browser/url-to-page-demo/index.html"
+    ],
+    "legacyRoute": "/index.en.html",
+    "legacyRouteServes": "index.html without redirecting",
+    "preservation": "Original result JSON, HAR, stdout/stderr, screenshots and evidence/source files remain unchanged.",
+    "verification": {
+      "purpose": "Syntax and HTTP checks after consolidating demo entry points; original browser measurements are unchanged",
+      "startedAtUtc": "2026-12-16T22:05:30.280Z",
+      "node": "v24.24.0",
+      "checks": [
+        "Six runtime JavaScript files pass node --check",
+        "storage-demo: entry points, static assets, no-store and missing route checked",
+        "A13 API returns the recorded row counts, ID ranges and UTF-8 body sizes for full data and pages one/two",
+        "performance-demo: entry points, static assets, no-store and missing route checked",
+        "A14 API returns the three expected orders",
+        "url-to-page-demo: entry points, static assets, no-store and missing route checked",
+        "All nine page-route requests returned the canonical index.html bytes without redirecting",
+        "A11 new-tab link uses index.html with target=_blank and rel=noopener"
+      ],
+      "finishedAtUtc": "2026-12-16T22:05:31.869Z",
+      "serversStopped": true,
+      "localMarkdownLinksChecked": 181,
+      "brokenLinks": 0,
+      "unchangedRecordedFiles": 73,
+      "originalScreenshotsPreserved": 32
+    },
+    "currentRuntimeFiles": [
+      {
+        "file": "notes/06-frontend-browser/storage-demo/index.html",
+        "bytes": 1874,
+        "sha256": "8cd42201358574d63c0fbafdea522bd80b273c8565c8041adef9b73e62c97e8b"
+      },
+      {
+        "file": "notes/06-frontend-browser/storage-demo/server.js",
+        "bytes": 1030,
+        "sha256": "f4ed3cda373e54b47f9241c3a92d4d7ff2b81dd27ea037a88ccb4e140e222443"
+      },
+      {
+        "file": "notes/06-frontend-browser/performance-demo/index.html",
+        "bytes": 2896,
+        "sha256": "c9839fc9096bf8b0423c61d9bf2df7378aa80a014acb94ce2985c76f2bb77342"
+      },
+      {
+        "file": "notes/06-frontend-browser/performance-demo/server.js",
+        "bytes": 3249,
+        "sha256": "fcc6825c0bd466ef52e73154ae37cba002c5b8bec0546ce3d4879d75ea093295"
+      },
+      {
+        "file": "notes/06-frontend-browser/url-to-page-demo/index.html",
+        "bytes": 1306,
+        "sha256": "90d8b76079b72d267d0d71ea93c045e7107bd1110b3ba7cdc9209dfaef6b3dd9"
+      },
+      {
+        "file": "notes/06-frontend-browser/url-to-page-demo/server.js",
+        "bytes": 2342,
+        "sha256": "37f6a413b09f4f7e0897a7543c0885fad7c2c1df8f6cacf42704bc439910ba60"
+      }
+    ]
+  }
+}

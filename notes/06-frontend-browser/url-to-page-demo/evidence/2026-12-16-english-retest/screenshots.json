@@ -1,0 +1,71 @@
+{
+  "timezone": "Australia/Sydney",
+  "captureMethod": "Raw Windows browser/DevTools window images, saved without cropping, annotations or image translation",
+  "timestampNote": "imageSavedAtUtc is the image file-save time. Original navigation timing is recorded separately in HAR and JSON.",
+  "screenshots": [
+    {
+      "screenshot": "01-local-network-waterfall.jpg",
+      "description": "Local English reload: five filtered requests, HTTP/1.1, status 200, waterfall and load event markers",
+      "imageSavedAtUtc": "2026-12-16T12:19:47.744Z",
+      "mimeType": "image/jpeg",
+      "bytes": 113787,
+      "sha256": "91d1149b2b5cbaa716ea3239900dcac04c5a8b8837f7426041c788647b812f8c"
+    },
+    {
+      "screenshot": "02-local-html-timing.jpg",
+      "description": "Original HTML Timing panel: queueing, stalled, request, wait, download and total",
+      "imageSavedAtUtc": "2026-12-16T12:22:35.565Z",
+      "mimeType": "image/jpeg",
+      "bytes": 105076,
+      "sha256": "9fc691551f65901b2ea2ea1340cba9a66d21d25e885c66f03d1f8f6100bb87e9"
+    },
+    {
+      "screenshot": "03-local-api-timing.jpg",
+      "description": "Original API Timing panel: waiting 309.22 ms, full interval 326.17 ms",
+      "imageSavedAtUtc": "2026-12-16T12:23:07.283Z",
+      "mimeType": "image/jpeg",
+      "bytes": 105583,
+      "sha256": "0586e393540259fe584a48a503fdf1c7f18d6639c44d4f4384683801252e9cbb"
+    },
+    {
+      "screenshot": "04-local-english-page.jpg",
+      "description": "English page after saving the same load JSON, showing resource protocols and timing table",
+      "imageSavedAtUtc": "2026-12-16T12:23:31.913Z",
+      "mimeType": "image/jpeg",
+      "bytes": 111581,
+      "sha256": "3c13720475414d5f96ccdb5d51504a5da08891d29dd6743088390170aa858d61"
+    },
+    {
+      "screenshot": "05-local-milestones.jpg",
+      "description": "Original page milestones: load end 558.3 ms, API body end 857.5 ms, order DOM update 874.5 ms",
+      "imageSavedAtUtc": "2026-12-16T12:23:51.530Z",
+      "mimeType": "image/jpeg",
+      "bytes": 107010,
+      "sha256": "2efbe740513fcaaef709b369fdb54c6ab301ec1428c3406d6a813a9f241bbab2"
+    },
+    {
+      "screenshot": "06-https-h3-waterfall.jpg",
+      "description": "IANA English HTTPS page: nine domain-filtered requests, HTTP/3 (h3), status 200, original Network waterfall",
+      "imageSavedAtUtc": "2026-12-16T19:22:02.428Z",
+      "mimeType": "image/jpeg",
+      "bytes": 137358,
+      "sha256": "4ff3ad8bf5e488f3f9bb39e3e6d05aca24f38407ebda7002633d690758ae0214"
+    },
+    {
+      "screenshot": "07-https-h3-timing.jpg",
+      "description": "Original HTTP/3 Timing: DNS 194.72 ms, Initial connection/SSL overlap 21.21 ms, panel total 252.68 ms",
+      "imageSavedAtUtc": "2026-12-16T19:24:57.930Z",
+      "mimeType": "image/jpeg",
+      "bytes": 112112,
+      "sha256": "45c04dce11b1bbf046ee954ce954a913d99d90fb06053f7913bae03db5b92c7a"
+    },
+    {
+      "screenshot": "08-https-english-page.jpg",
+      "description": "Original IANA English documentation page used for the HTTP/3 capture",
+      "imageSavedAtUtc": "2026-12-16T19:25:37.094Z",
+      "mimeType": "image/jpeg",
+      "bytes": 114645,
+      "sha256": "049df5f70f3956d4a9f99fb1dc964683b39b0c1e395486d5971ec23e07b65487"
+    }
+  ]
+}

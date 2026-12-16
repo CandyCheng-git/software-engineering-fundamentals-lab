@@ -1,0 +1,40 @@
+{
+  "topic": "A12 N+1 queries",
+  "timezone": "Australia/Sydney",
+  "startedAtUtc": "2026-12-16T11:45:49.884Z",
+  "endedAtUtc": "2026-12-16T11:45:51.136Z",
+  "startedAtSydney": "16/12/2026, 22:45:49.884",
+  "endedAtSydney": "16/12/2026, 22:45:51.136",
+  "durationMs": 1252,
+  "executable": "C:/Users/Candy/.codex/tmp/fundamentals-a08-a12-20261216/Scripts/python.exe",
+  "arguments": [
+    "-u",
+    "C:\\Users\\Candy\\OneDrive\\Attachments\\CoverDocuments\\AU_Applications\\Industry Fund Services (IFS)\\Obsidian-IFS\\Notes-Software-Engineering-Fundamentals-Lab\\GitHub_PrivateNotes\\notes\\04-database\\n_plus_one_examples.py"
+  ],
+  "workingDirectory": "C:\\Users\\Candy\\OneDrive\\Attachments\\CoverDocuments\\AU_Applications\\Industry Fund Services (IFS)\\Obsidian-IFS\\Notes-Software-Engineering-Fundamentals-Lab\\GitHub_PrivateNotes",
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\Users\\Candy\\.codex\\tmp\\fundamentals-a08-a12-20261216\\Scripts\\python.exe",
+    "sqlite": "3.53.1",
+    "django": "6.0.11"
+  },
+  "exitCode": 0,
+  "signal": null,
+  "source": {
+    "file": "source/n_plus_one_examples.py",
+    "sha256": "6b17dbe4a469facbb741e0268c53ae6cc9a75b41d548751106c93e79d53eff85"
+  },
+  "stdout": {
+    "file": "stdout.txt",
+    "bytes": 337,
+    "sha256": "464d653d06c32e91675f226a77449ba7e79ea08f102bd60eb62a348306d90797"
+  },
+  "stderr": {
+    "file": "stderr.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "conditions": "Fresh in-memory SQLite database. Three customers and three orders. Query counts include iteration and related-field reads, excluding data setup.",
+  "screenshotNote": "Screenshots are captured separately from the English saved-output viewer. They are not live terminal captures.",
+  "timingNote": "durationMs is one complete process run, including startup and setup; it is not a query performance comparison."
+}

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-16",
+  "timezone": "Australia/Sydney",
+  "platform": "Windows",
+  "browser": "Google Chrome 159.0.8154.59",
+  "origin": "http://127.0.0.1:8765",
+  "method": "UI controls in a normal Chrome window; values transcribed from visible JSON snapshots. No browser restart or private-mode test.",
+  "steps": [
+    { "step": "A initial load", "at": "2026-12-16T05:50:38.854Z", "navigationType": "navigate", "openerPresent": false, "memory": null, "session": null, "local": null },
+    { "step": "A seed", "at": "2026-12-16T05:50:55.297Z", "navigationType": "navigate", "openerPresent": false, "memory": 1, "session": "1", "local": "dark" },
+    { "step": "A full reload", "at": "2026-12-16T05:51:20.494Z", "navigationType": "reload", "openerPresent": false, "memory": null, "session": "1", "local": "dark" },
+    { "step": "B new tab via noopener link", "at": "2026-12-16T05:51:24.831Z", "navigationType": "navigate", "openerPresent": false, "memory": null, "session": null, "local": "dark" },
+    { "step": "B set own session to 2", "at": "2026-12-16T05:51:29.408Z", "navigationType": "navigate", "openerPresent": false, "memory": null, "session": "2", "local": "dark" },
+    { "step": "B set local theme to light", "at": "2026-12-16T05:51:32.908Z", "navigationType": "navigate", "openerPresent": false, "memory": null, "session": "2", "local": "light" },
+    { "step": "A displayed snapshot before reread", "at": "2026-12-16T05:51:20.494Z", "note": "This is the old displayed snapshot, not a new storage read. A already received the storage event below.", "navigationType": "reload", "openerPresent": false, "memory": null, "session": "1", "local": "dark" },
+    { "step": "A reread after B changes", "at": "2026-12-16T05:51:43.221Z", "navigationType": "reload", "openerPresent": false, "memory": null, "session": "1", "local": "light" },
+    { "step": "B reread after A closed, before closing B", "at": "2026-12-16T05:52:41.832Z", "navigationType": "navigate", "openerPresent": false, "memory": null, "session": "2", "local": "light" },
+    { "step": "C new tab typed URL after both demo tabs closed", "at": "2026-12-16T05:53:00.278Z", "navigationType": "navigate", "openerPresent": false, "memory": null, "session": null, "local": "light" },
+    { "step": "B restored with Ctrl+Shift+T while C remained open", "at": "2026-12-16T05:53:11.124Z", "navigationType": "back_forward", "openerPresent": false, "memory": null, "session": "2", "local": "light" }
+  ],
+  "storageEventObservedInA": {
+    "at": "2026-12-16T05:51:32.910Z",
+    "area": "localStorage",
+    "key": "ifs-lab:a11:theme",
+    "oldValue": "dark",
+    "newValue": "light"
+  },
+  "notTested": [
+    "Full browser exit and restart",
+    "Private browsing and other browsers",
+    "Opener-copy behaviour and duplicate-tab behaviour",
+    "Different origins, blocked storage, quota failure and browser eviction",
+    "Backend API or database persistence",
+    "The cleanup button"
+  ]
+}

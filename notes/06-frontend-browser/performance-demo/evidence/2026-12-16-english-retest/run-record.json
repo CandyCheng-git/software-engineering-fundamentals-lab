@@ -1,0 +1,83 @@
+{
+  "topic": "A13 English list performance retest",
+  "timezone": "Australia/Sydney",
+  "originalResultFilename": "results-2026-12-16T12-04-57-205Z.json",
+  "resultFile": "results.json",
+  "resultSha256": "edc9a21fd179981e726ef41d1d4cf6e2487f3fc63820ecea7cc37982eb8a19d9",
+  "pageUrl": "http://127.0.0.1:8766/index.en.html",
+  "comparisonStartedAtUtc": "2026-12-16T11:54:37.168Z",
+  "comparisonCompletedAtUtc": "2026-12-16T11:54:39.450Z",
+  "resultsSavedAtUtc": "2026-12-16T12:04:57.199Z",
+  "warmups": 4,
+  "comparisonSamples": 20,
+  "manualSamples": 8,
+  "functionalChecks": 7,
+  "applicationTaskErrors": [],
+  "sourceFiles": [
+    {
+      "file": "source/index.html",
+      "sha256": "0ac8727743613c0c5027f4515a394499c74be817b31056bc4f645828f7ec4c76"
+    },
+    {
+      "file": "source/index.en.html",
+      "sha256": "c9839fc9096bf8b0423c61d9bf2df7378aa80a014acb94ce2985c76f2bb77342"
+    },
+    {
+      "file": "source/performance-demo.js",
+      "sha256": "55e2ff7e33e1e3f89c230a5eed5ec2945846e1ea484ca0460eef708990d3f91e"
+    },
+    {
+      "file": "source/server.js",
+      "sha256": "f3c8951cbca56b9399b5ee61fed0b15a3ccc614a3bb12be8b2fa0bde16570136"
+    }
+  ],
+  "measurementConditions": {
+    "zoomDuringComparison": "100%",
+    "viewportCssPx": {
+      "width": 1298,
+      "height": 863
+    },
+    "listClientHeightCssPx": 382,
+    "rowHeightCssPx": 32,
+    "overscan": 4,
+    "network": "HTTP loopback; no-store; no compression or artificial delay",
+    "backend": "Synthetic data prepared in memory; no database",
+    "devToolsDuringComparison": "Closed",
+    "background": "Other tabs and extensions remained enabled",
+    "throttling": "No throttling was configured in this test. CPU and Network selectors were inspected after comparison and both displayed No throttling; no settings were changed."
+  },
+  "metadataLimitation": {
+    "field": "environment.devicePixelRatio",
+    "recordedValue": 1.125,
+    "capturePoint": "Page load at 90% zoom, before resetting zoom to 100% for comparison",
+    "meaning": "This is not a verified comparison-time devicePixelRatio. Viewport width and height were refreshed at comparison start. The comparison-time devicePixelRatio was not captured.",
+    "originalJsonPreserved": true
+  },
+  "manualOutlier": {
+    "mode": "client-page",
+    "atUtc": "2026-12-16T11:59:38.771Z",
+    "fetchBodyMs": 1879.9,
+    "totalToLayoutMs": 1887.1,
+    "explanation": "Occurred during later screenshot/window interactions. No Performance trace was recorded to diagnose the delay. The sample is retained and excluded from comparison medians."
+  },
+  "browserConsoleObservation": {
+    "favicon": "favicon.ico returned 404; unrelated to the orders API",
+    "extensionMessages": "Two informational messages from an enabled translation extension were visible",
+    "screenshotAutomation": "Accessibility capture and offscreen-coordinate errors occurred after the comparison, during evidence collection; no benchmark rerun was performed."
+  },
+  "notMeasured": [
+    "paint/composite",
+    "continuous-scroll FPS",
+    "heap memory",
+    "INP/LCP",
+    "mobile or other browsers",
+    "slow network or CPU throttling comparisons",
+    "lazy loading",
+    "real database",
+    "last-page pagination",
+    "error retry",
+    "variable row heights",
+    "complete keyboard or screen-reader accessibility"
+  ],
+  "screenshotsManifest": "screenshots.json"
+}

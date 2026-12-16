@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A13 List performance experiment</title>
+<style>
+  * { box-sizing: border-box; }
+  body { max-width: 1100px; margin: 24px auto; padding: 0 24px; font: 16px/1.5 system-ui, sans-serif; color: #253440; background: #f7f8fa; }
+  h1 { font-size: 26px; margin-bottom: 8px; }
+  button { font: inherit; margin: 3px; padding: 7px 10px; cursor: pointer; }
+  button:disabled { cursor: wait; }
+  table { width: 100%; border-collapse: collapse; background: white; }
+  th, td { padding: 7px 9px; border: 1px solid #cbd5df; text-align: left; }
+  pre { white-space: pre-wrap; overflow-wrap: anywhere; background: white; padding: 12px; border: 1px solid #cbd5df; }
+  #viewport { height: 384px; overflow-y: auto; border: 1px solid #aab9c8; background: white; position: relative; }
+  #layer { position: relative; }
+  .order-row { height: 32px; padding: 4px 10px; border-bottom: 1px solid #e1e6eb; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .windowed .order-row { position: absolute; left: 0; right: 0; }
+  #status { min-height: 24px; }
+</style>
+<h1>A13 List performance experiment</h1>
+<p>10,000 synthetic orders. Compare response size, downloaded rows and list DOM rows. Timings stop after forced layout; paint is not measured.</p>
+<div>
+  <button id="all" data-mode="all">All data + all rows</button>
+  <button id="client-page" data-mode="client-page">All data + 50 rows</button>
+  <button id="server-page" data-mode="server-page">API page (50 rows)</button>
+  <button id="virtual" data-mode="virtual">All data + virtual rows</button>
+</div>
+<div>
+  <button id="compare">Compare: 1 warmup + 5 rounds</button>
+  <button id="save" disabled>Save results to a local file</button>
+</div>
+<p id="status" role="status">Not started. Keep this tab in the foreground during comparison.</p>
+<h2>Median for each mode</h2>
+<table>
+  <thead><tr><th>Mode</th><th>JSON body bytes</th><th>Downloaded rows</th><th>List DOM rows</th><th>Fetch body ms</th><th>Parse ms</th><th>DOM + layout ms</th><th>Fetch to layout ms</th></tr></thead>
+  <tbody id="summary"></tbody>
+</table>
+<h2>Current list</h2>
+<p id="list-info">Not loaded</p>
+<div>
+  <button id="previous" disabled>Previous page</button><button id="next" disabled>Next page</button>
+  <button id="top" disabled>Scroll to top</button><button id="middle" disabled>Scroll to middle</button><button id="bottom" disabled>Scroll to bottom</button>
+</div>
+<pre id="current">No snapshot yet</pre>
+<div id="viewport" tabindex="0" aria-label="Order list. Use arrow keys or Page Down to scroll.">
+  <div id="layer" role="list"></div>
+</div>
+<h2>Functional checks</h2>
+<pre id="checks">[]</pre>
+<details><summary>Conditions and environment</summary><pre id="environment"></pre></details>
+<script src="performance-demo.js"></script>
+</html>

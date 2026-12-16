@@ -1,0 +1,150 @@
+{
+  "topic": "A14 URL-to-page English retest",
+  "timezone": "Australia/Sydney",
+  "bundleFolderDateMeaning": "Started 2026-12-16; local run and screenshots on Dec16, public HTTPS run and screenshots on Dec17 Sydney time",
+  "environment": {
+    "os": "Windows",
+    "chrome": "159.0.8154.59",
+    "node": "24.24.0",
+    "localViewportCssPx": {
+      "width": 1298,
+      "height": 863
+    },
+    "localZoomPercent": 100
+  },
+  "settings": {
+    "disableCacheDuringCapture": true,
+    "disableCacheRestoredUnchecked": true,
+    "keepLog": false,
+    "networkThrottling": "No throttling",
+    "extensionsEnabled": true,
+    "osDnsCacheCleared": false,
+    "allConnectionsForceClosed": false
+  },
+  "local": {
+    "url": "http://127.0.0.1:8767/index.en.html",
+    "reloadRequestedAtUtc": "2026-12-16T12:17:30.316Z",
+    "navigationTimeOriginUnixMs": 1797423450553.9,
+    "navigationTimeOriginSydney": "2026-12-16T23:17:30.5539+11:00",
+    "resultCapturedAtUtc": "2026-12-16T12:17:31.429Z",
+    "resultSaveFilename": "results-2026-12-16T12-23-21-229Z.json",
+    "harIncludes": "Five initial domain-filtered GETs, exported before the results-save POST",
+    "navigationType": "reload",
+    "protocol": "http/1.1",
+    "artificialApiDelayMs": 300,
+    "loadEndMs": 558.3,
+    "apiResponseEndMs": 857.5,
+    "ordersDomUpdatedMs": 874.5
+  },
+  "https": {
+    "url": "https://www.iana.org/help/example-domains",
+    "navigationRequestedAtUtc": "2026-12-16T19:21:13.498Z",
+    "documentHarStartedAtUtc": "2026-12-16T19:21:13.698Z",
+    "documentHarStartedAtSydney": "2026-12-17T06:21:13.698+11:00",
+    "protocol": "h3",
+    "status": 200,
+    "filteredRequests": 9,
+    "preparationNote": "example.com showed multilingual notice text; IANA English documentation page was selected for the recorded HTTPS run."
+  },
+  "derivedComparisons": {
+    "localOriginAlignment": {
+      "harPageOriginMinusNavigationTimeOriginMs": 3.10009765625,
+      "domContentLoaded": {
+        "navigationEndMs": 531.7,
+        "harPageMs": 528.5880000001271,
+        "residualAfterOriginAlignmentMs": 0.011902343622978151
+      },
+      "load": {
+        "navigationEndMs": 558.3,
+        "harPageMs": 555.2289999995992,
+        "residualAfterOriginAlignmentMs": -0.02909765584922752
+      }
+    },
+    "httpsDocument": {
+      "harTimeMs": 447.39100000370297,
+      "uiTimingTotalMs": 252.68,
+      "differenceMs": 194.71100000370296,
+      "harDnsMs": 194.715,
+      "harConnectMs": 217.76,
+      "uiInitialConnectionMs": 21.21,
+      "note": "Difference is numerically close to DNS duration. Accounting/overlap cause remains unverified. Raw HAR unchanged. SSL overlaps Initial connection and must not be added again."
+    }
+  },
+  "rawArtifacts": [
+    {
+      "file": "local-network.har",
+      "originalPath": "C:/Users/Candy/Downloads/a14-local-en-2026-12-16.har",
+      "bytes": 30268,
+      "sha256": "77e7f2e3de0def8d5eca8bac6f6ba14ec2b1cee901493b9d09868d35c31dce06",
+      "matchesOriginal": true
+    },
+    {
+      "file": "https-iana.har",
+      "originalPath": "C:/Users/Candy/Downloads/a14-iana-en-2026-12-17.har",
+      "bytes": 3230965,
+      "sha256": "7ecd74ad9c217a0b7e481d6849cce15357a74f2a4823e7e3b80811e4a034263c",
+      "matchesOriginal": true
+    },
+    {
+      "file": "local-results.json",
+      "originalPath": "C:/Users/Candy/OneDrive/Attachments/CoverDocuments/AU_Applications/Industry Fund Services (IFS)/Obsidian-IFS/Notes-Software-Engineering-Fundamentals-Lab/GitHub_PrivateNotes/notes/06-frontend-browser/url-to-page-demo/results-2026-12-16T12-23-21-229Z.json",
+      "bytes": 4449,
+      "sha256": "11fe1ac33226d95cea79f23fc5bd70d7966383bcc181d0ef69ae19532e0ed3e7",
+      "matchesOriginal": true
+    }
+  ],
+  "screenshotManifest": "screenshots.json",
+  "uiObservations": "ui-observations.json",
+  "sourceSnapshot": [
+    {
+      "file": "source/index.en.html",
+      "bytes": 1306,
+      "sha256": "90d8b76079b72d267d0d71ea93c045e7107bd1110b3ba7cdc9209dfaef6b3dd9",
+      "matchesLocalHarResponseBody": true
+    },
+    {
+      "file": "source/index.html",
+      "bytes": 1238,
+      "sha256": "738aa775a1e4a43dd26cfb159cc16b60e696b54dfec2425427ce94673a325e37",
+      "matchesLocalHarResponseBody": null
+    },
+    {
+      "file": "source/app.js",
+      "bytes": 5826,
+      "sha256": "20db92e1c47e3f6f490ce02bad3a129d8eaae4fa3f68f8679b52ad55e42db99f",
+      "matchesLocalHarResponseBody": true
+    },
+    {
+      "file": "source/server.js",
+      "bytes": 2345,
+      "sha256": "1754b9103b44d35c644239066bb91816114e836e0e6a280cd606939d31eadadf",
+      "matchesLocalHarResponseBody": null
+    },
+    {
+      "file": "source/styles.css",
+      "bytes": 514,
+      "sha256": "6c099ff04d933242e81aa07bff6f4e5d5553f69bd954169fa18bdd9a4e93b6ba",
+      "matchesLocalHarResponseBody": true
+    },
+    {
+      "file": "source/preview.svg",
+      "bytes": 372,
+      "sha256": "50662735ce4bf08f588d97c094a8f2d3d9c4e9a4f5cb0b76e4f44686caaaf6db",
+      "matchesLocalHarResponseBody": true
+    }
+  ],
+  "notTested": [
+    "Repeated controlled cold/warm cache comparison",
+    "Packet capture or QUIC frame inspection",
+    "Actual TLS version and certificate-chain analysis",
+    "DNS resolution chain or cleared OS DNS cache",
+    "Rendering Performance trace, paint timing, LCP or interaction-ready timing",
+    "Redirect, Service Worker and bfcache scenarios",
+    "Root cause of HTTPS HAR/Timing accounting discrepancy"
+  ],
+  "validation": [
+    "8 raw JPEG files match saved byte lengths and SHA-256 hashes",
+    "Local HAR: five GET/200/HTTP1.1 entries; HTTPS HAR: nine GET/200/h3 entries",
+    "Local page-event residuals after origin alignment are below 0.1 ms"
+  ]
+}

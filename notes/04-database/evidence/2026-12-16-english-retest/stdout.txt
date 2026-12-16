@@ -1,0 +1,5 @@
+Django 6.0.11
+Orders: plain: 4 queries; [(101, 'Amy'), (102, 'Amy'), (103, 'Ben')]
+Orders: select_related: 1 queries; [(101, 'Amy'), (102, 'Amy'), (103, 'Ben')]
+Customers: plain: 4 queries; [('Amy', [101, 102]), ('Ben', [103]), ('Cat', [])]
+Customers: prefetch_related: 2 queries; [('Amy', [101, 102]), ('Ben', [103]), ('Cat', [])]

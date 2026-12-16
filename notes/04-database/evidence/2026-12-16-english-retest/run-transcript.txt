@@ -1,0 +1,29 @@
+A12 N+1 queries - saved process output
+This file was opened after the run. It is not a live terminal.
+
+Command: python -u notes/04-database/n_plus_one_examples.py
+Run started (Sydney, AEDT UTC+11): 16/12/2026, 22:45:49.884
+Run ended   (Sydney, AEDT UTC+11): 16/12/2026, 22:45:51.136
+Run started (UTC): 2026-12-16T11:45:49.884Z
+Run ended   (UTC): 2026-12-16T11:45:51.136Z
+
+Python: 3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]
+SQLite: 3.53.1
+Django: 6.0.11
+Exit code: 0
+Database: fresh in-memory SQLite; setup excluded from query counts.
+
+--- STDOUT (complete, verbatim) ---
+Django 6.0.11
+Orders: plain: 4 queries; [(101, 'Amy'), (102, 'Amy'), (103, 'Ben')]
+Orders: select_related: 1 queries; [(101, 'Amy'), (102, 'Amy'), (103, 'Ben')]
+Customers: plain: 4 queries; [('Amy', [101, 102]), ('Ben', [103]), ('Cat', [])]
+Customers: prefetch_related: 2 queries; [('Amy', [101, 102]), ('Ben', [103]), ('Cat', [])]
+--- END STDOUT ---
+
+STDERR bytes: 0
+No stderr output.
+
+The script checks both query counts and returned rows for every case.
+This run does not measure query latency, production databases or large datasets.
+Raw stdout.txt, stderr.txt, source and SHA-256 hashes are saved beside this file.

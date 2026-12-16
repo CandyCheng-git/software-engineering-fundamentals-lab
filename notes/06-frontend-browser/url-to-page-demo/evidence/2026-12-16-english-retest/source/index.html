@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A14 網頁載入練習</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <h1>A14 網頁載入練習</h1>
+    <p>HTML 先有標題同空列表，JavaScript 再取訂單。API 刻意等 300 ms，方便比較 load 同訂單完成嘅時刻。</p>
+    <img src="preview.svg" width="560" height="96" alt="HTML、CSS、JavaScript 同 API 嘅練習標記">
+    <p id="status" role="status">HTML 已有內容，等待 JavaScript。</p>
+    <ul id="orders"></ul>
+    <button id="save" disabled>儲存今次載入紀錄</button>
+    <h2>相對導航起點嘅時間（ms）</h2>
+    <table><thead><tr><th>資源</th><th>發起類型</th><th>協定</th><th>開始</th><th>首 byte</th><th>接收完成</th><th>接收完成−開始</th></tr></thead><tbody id="timings"></tbody></table>
+    <h2>導航同應用程式時刻</h2>
+    <pre id="milestones">等待載入完成。</pre>
+    <details><summary>環境同量度範圍</summary><pre id="environment"></pre></details>
+  </main>
+</body>
+</html>

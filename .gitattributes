@@ -1,0 +1,6 @@
+# Preserve recorded bytes so evidence hashes survive staging and checkout.
+notes/**/evidence/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Live demo files also have hashes in the cleanup record.
+notes/06-frontend-browser/*-demo/* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+notes/**/*.json -text
+notes/**/*.har -text

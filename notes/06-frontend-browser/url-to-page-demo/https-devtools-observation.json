@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-16",
+  "navigationStartedDateTimeFromHar": "2026-12-16T06:20:26.041Z",
+  "url": "https://example.com/",
+  "browser": "Google Chrome 159.0.8154.59 on Windows",
+  "method": "Values transcribed from Chrome DevTools Network and Timing UI; no console injection, packet capture or server access.",
+  "conditions": {
+    "disableCacheDuringCapture": true,
+    "disableCacheRestoredToUncheckedAfterCapture": true,
+    "throttling": "No throttling",
+    "domainFilter": "domain:example.com",
+    "freshDnsOrConnectionNotGuaranteed": true,
+    "extensionsWereEnabled": true
+  },
+  "networkRows": [
+    { "name": "example.com", "url": "https://example.com/", "status": 200, "protocol": "h2", "displayedTimeMsRounded": 105 },
+    { "name": "s.js", "url": "https://example.com/s.js", "status": 200, "protocol": "h2", "displayedTimeMsRounded": 72 }
+  ],
+  "pageMilestonesDisplayedMs": { "DOMContentLoaded": 330, "load": 367 },
+  "documentTimingPanel": {
+    "queuedAtMs": 0,
+    "startedAtMs": 9.99,
+    "totalMs": 114.73,
+    "stages": [
+      { "name": "Queueing", "startMs": 0, "durationMs": 9.99 },
+      { "name": "Stalled", "startMs": 9.99, "durationMs": 4.84 },
+      { "name": "DNS lookup", "startMs": 14.84, "durationMs": 28.28 },
+      { "name": "Initial connection", "startMs": 43.27, "durationMs": 44.16 },
+      { "name": "SSL", "startMs": 59.97, "durationMs": 27.45, "includedIn": "Initial connection" },
+      { "name": "Request sent", "startMs": 88.19, "durationMs": 1.06 },
+      { "name": "Waiting for server response", "startMs": 89.26, "durationMs": 19.69 },
+      { "name": "Content download", "startMs": 108.94, "durationMs": 5.78 }
+    ]
+  },
+  "exportDiscrepancy": {
+    "harFile": "example.com.har",
+    "documentHarTimeMs": 143.00700000740585,
+    "documentHarConnectMs": 72.59899999999999,
+    "documentHarSslMs": 27.452000000000005,
+    "note": "HAR .time and .timings.connect differ from Timing panel values. Both sources are preserved; cause was not established. Do not treat them as interchangeable measurements."
+  }
+}

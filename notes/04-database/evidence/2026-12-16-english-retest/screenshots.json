@@ -1,0 +1,40 @@
+{
+  "timezone": "Australia/Sydney",
+  "captureMethod": "Unedited raw Chrome window screenshots returned by Windows computer-use",
+  "note": "The browser displays saved output files after the Python run. These are not terminal screenshots. UI labels and visible content are English.",
+  "runRecord": "run-record.json",
+  "screenshots": [
+    {
+      "screenshot": "01-complete-run-record.jpg",
+      "fileShown": "run-transcript.txt",
+      "url": "http://127.0.0.1:8768/run-transcript.txt",
+      "screenshotSavedAtUtc": "2026-12-16T11:48:13.868Z",
+      "zoom": "150%",
+      "mimeType": "image/jpeg",
+      "bytes": 150363,
+      "sha256": "05ae877e93e3c1ca7470e9516bbc77f1e6c1a8112cf4bd5991565cac7308f063"
+    },
+    {
+      "screenshot": "02-raw-stdout.jpg",
+      "fileShown": "stdout.txt",
+      "url": "http://127.0.0.1:8768/stdout.txt",
+      "screenshotSavedAtUtc": "2026-12-16T11:48:34.828Z",
+      "zoom": "150%",
+      "mimeType": "image/jpeg",
+      "bytes": 66399,
+      "sha256": "cfc8b4d3451d6a0a1e3d85bc5a4e45e638f8cdce9fef9778b9e1b32b8d02c6bd"
+    }
+  ],
+  "timestampNote": "screenshotSavedAtUtc is the image-save time. The original Python run start and end are stored in run-record.json.",
+  "zoomRestoredTo": "90% after capture",
+  "filesShown": [
+    {
+      "file": "run-transcript.txt",
+      "sha256": "24d563974895589c9f0a51c01904605c9bb3468f64c335ce2d5d0c9c78741724"
+    },
+    {
+      "file": "stdout.txt",
+      "sha256": "464d653d06c32e91675f226a77449ba7e79ea08f102bd60eb62a348306d90797"
+    }
+  ]
+}

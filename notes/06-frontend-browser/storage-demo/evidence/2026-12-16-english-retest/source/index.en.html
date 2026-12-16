@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A11 Storage experiment</title>
+<style>
+  body { max-width: 920px; margin: 32px auto; padding: 0 24px; font: 17px/1.6 system-ui, sans-serif; color: #24313b; background: #f7f8fa; }
+  h1 { font-size: 28px; margin-bottom: 8px; }
+  button, a { font: inherit; }
+  button { padding: 8px 14px; margin: 4px; cursor: pointer; }
+  pre { padding: 16px; background: white; border: 1px solid #ccd5dc; white-space: pre-wrap; overflow-wrap: anywhere; }
+  #status { min-height: 1.6em; }
+  details { margin: 16px 0; }
+</style>
+<h1>A11 Storage experiment</h1>
+<p>Write the starting values, then compare reloads and new tabs. Reading values does not write them again.</p>
+<div>
+  <button id="seed">Write starting values: 1 / 1 / dark</button>
+  <button id="read">Read current values</button>
+  <button id="session-two">Set this tab's session to 2</button>
+  <button id="light">Set local theme to light</button>
+  <button id="reload">Full reload</button>
+</div>
+<p><a id="new-tab" target="_blank" rel="noopener" href="index.en.html">Open a new tab (noopener)</a></p>
+<p id="status" role="status"></p>
+<h2>Last snapshot</h2>
+<pre id="snapshot" aria-live="polite"></pre>
+<p>Storage events are logged below. The snapshot above changes only when read again, so a stored value and its displayed value can differ.</p>
+<h2>Storage events from other pages</h2>
+<pre id="events" aria-live="polite">[]</pre>
+<details>
+  <summary>Environment</summary>
+  <pre id="environment"></pre>
+</details>
+<details>
+  <summary>Reset before another experiment</summary>
+  <p>This removes only the two demo keys and this page's memory value. Each tab has its own session storage.</p>
+  <button id="reset">Reset demo values</button>
+</details>
+<script src="storage-demo.js"></script>
+</html>

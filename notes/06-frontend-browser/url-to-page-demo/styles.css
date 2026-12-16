@@ -1,0 +1,9 @@
+* { box-sizing: border-box; }
+body { background: #f7f8fa; color: #253440; font: 16px/1.6 system-ui, sans-serif; margin: 24px; }
+main { max-width: 1080px; margin: auto; }
+h1 { font-size: 28px; }
+img { max-width: 100%; height: auto; }
+button { font: inherit; padding: 8px 14px; }
+table { border-collapse: collapse; width: 100%; background: white; }
+th, td { border: 1px solid #cbd5df; padding: 6px 10px; text-align: left; }
+pre { white-space: pre-wrap; background: white; border: 1px solid #cbd5df; padding: 16px; }

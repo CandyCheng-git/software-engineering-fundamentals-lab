@@ -1,0 +1,324 @@
+{
+  "captureMethod": "Unedited raw JPEG browser-window screenshots returned by Windows computer-use; not reconstructed page images",
+  "timezone": "Australia/Sydney",
+  "pageUrl": "http://127.0.0.1:8765/index.en.html",
+  "steps": [
+    {
+      "step": "01-a-existing-local-value",
+      "tab": "A",
+      "snapshot": {
+        "action": "page-load",
+        "at": "2026-12-16T11:33:25.558Z",
+        "origin": "http://127.0.0.1:8765",
+        "openerPresent": false,
+        "navigationType": "navigate",
+        "memory": null,
+        "session": null,
+        "local": "light"
+      },
+      "events": [],
+      "screenshot": "01-a-existing-local-value.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 93029,
+      "sha256": "21ba1a232eb87707b518b1d4712015ddce376805e6d0e510f4f8b4c02b4d160c",
+      "screenshotSavedAt": "2026-12-16T11:33:57.354Z"
+    },
+    {
+      "step": "02-a-seed",
+      "tab": "A",
+      "snapshot": {
+        "action": "seed",
+        "at": "2026-12-16T11:34:05.037Z",
+        "origin": "http://127.0.0.1:8765",
+        "openerPresent": false,
+        "navigationType": "navigate",
+        "memory": 1,
+        "session": "1",
+        "local": "dark"
+      },
+      "events": [],
+      "screenshot": "02-a-seed.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 91557,
+      "sha256": "d1d24dfd67c8a2278c6a366ce9f4ebb9878babc3720a1c43360de0d573cd27f3",
+      "screenshotSavedAt": "2026-12-16T11:34:31.396Z"
+    },
+    {
+      "step": "03-a-after-reload",
+      "tab": "A",
+      "snapshot": {
+        "action": "page-load",
+        "at": "2026-12-16T11:34:36.368Z",
+        "origin": "http://127.0.0.1:8765",
+        "openerPresent": false,
+        "navigationType": "reload",
+        "memory": null,
+        "session": "1",
+        "local": "dark"
+      },
+      "events": [],
+      "screenshot": "03-a-after-reload.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 92015,
+      "sha256": "3ef5f6beba82692b89de1c680074a00840fc44b20d3490d22016be40c3a70e2c",
+      "screenshotSavedAt": "2026-12-16T11:34:36.773Z"
+    },
+    {
+      "step": "04-b-new-noopener-tab",
+      "tab": "B",
+      "snapshot": {
+        "action": "page-load",
+        "at": "2026-12-16T11:34:42.762Z",
+        "origin": "http://127.0.0.1:8765",
+        "openerPresent": false,
+        "navigationType": "navigate",
+        "memory": null,
+        "session": null,
+        "local": "dark"
+      },
+      "events": [],
+      "screenshot": "04-b-new-noopener-tab.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 93604,
+      "sha256": "f059749e46ece07b7ef1380d4d36973cb595b7cfa27268b79dae8bc3018df886",
+      "screenshotSavedAt": "2026-12-16T11:34:43.098Z"
+    },
+    {
+      "step": "05-b-session-two",
+      "tab": "B",
+      "snapshot": {
+        "action": "session=2",
+        "at": "2026-12-16T11:35:00.938Z",
+        "origin": "http://127.0.0.1:8765",
+        "openerPresent": false,
+        "navigationType": "navigate",
+        "memory": null,
+        "session": "2",
+        "local": "dark"
+      },
+      "events": [],
+      "screenshot": "05-b-session-two.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 93518,
+      "sha256": "e36168277ebe2b632a1f85a44ccfa478857c8e8d579a0791712145ce4cd18242",
+      "screenshotSavedAt": "2026-12-16T11:35:01.267Z"
+    },
+    {
+      "step": "06-b-local-light",
+      "tab": "B",
+      "snapshot": {
+        "action": "local=light",
+        "at": "2026-12-16T11:35:06.379Z",
+        "origin": "http://127.0.0.1:8765",
+        "openerPresent": false,
+        "navigationType": "navigate",
+        "memory": null,
+        "session": "2",
+        "local": "light"
+      },
+      "events": [],
+      "screenshot": "06-b-local-light.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 93665,
+      "sha256": "104333132fe870da928110183de1897c8891fc9581d4d72d0031942d5ae4416e",
+      "screenshotSavedAt": "2026-12-16T11:35:06.723Z"
+    },
+    {
+      "step": "07-a-stale-display",
+      "tab": "A",
+      "snapshot": {
+        "action": "page-load",
+        "at": "2026-12-16T11:34:36.368Z",
+        "origin": "http://127.0.0.1:8765",
+        "openerPresent": false,
+        "navigationType": "reload",
+        "memory": null,
+        "session": "1",
+        "local": "dark"
+      },
+      "events": [
+        {
+          "at": "2026-12-16T11:35:06.379Z",
+          "area": "localStorage",
+          "key": "ifs-lab:a11:theme",
+          "oldValue": "dark",
+          "newValue": "light"
+        }
+      ],
+      "screenshot": "07-a-stale-display.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 92886,
+      "sha256": "de6982869218ab0961677f2e90377c85682a9e805a971b93963e1b3c42bcd9ee",
+      "screenshotSavedAt": "2026-12-16T11:35:13.146Z"
+    },
+    {
+      "step": "08-a-storage-event-detail",
+      "tab": "A",
+      "snapshot": {
+        "action": "page-load",
+        "at": "2026-12-16T11:34:36.368Z",
+        "origin": "http://127.0.0.1:8765",
+        "openerPresent": false,
+        "navigationType": "reload",
+        "memory": null,
+        "session": "1",
+        "local": "dark"
+      },
+      "events": [
+        {
+          "at": "2026-12-16T11:35:06.379Z",
+          "area": "localStorage",
+          "key": "ifs-lab:a11:theme",
+          "oldValue": "dark",
+          "newValue": "light"
+        }
+      ],
+      "screenshot": "08-a-storage-event-detail.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 81649,
+      "sha256": "e1df5016d619e23c94c3f1bdcdbc3718532f195abeb7b7ad2553b604b3ebef63",
+      "screenshotSavedAt": "2026-12-16T11:35:24.706Z"
+    },
+    {
+      "step": "09-a-read-shared-local",
+      "tab": "A",
+      "snapshot": {
+        "action": "read",
+        "at": "2026-12-16T11:35:35.556Z",
+        "origin": "http://127.0.0.1:8765",
+        "openerPresent": false,
+        "navigationType": "reload",
+        "memory": null,
+        "session": "1",
+        "local": "light"
+      },
+      "events": [
+        {
+          "at": "2026-12-16T11:35:06.379Z",
+          "area": "localStorage",
+          "key": "ifs-lab:a11:theme",
+          "oldValue": "dark",
+          "newValue": "light"
+        }
+      ],
+      "screenshot": "09-a-read-shared-local.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 96597,
+      "sha256": "be6e3ea75bdf06fb911d044964d89e1da05ce051401a247fcb9ab3d8af5be29a",
+      "screenshotSavedAt": "2026-12-16T11:35:35.838Z"
+    },
+    {
+      "step": "10-b-after-closing-a",
+      "tab": "B",
+      "snapshot": {
+        "action": "read",
+        "at": "2026-12-16T11:35:54.831Z",
+        "origin": "http://127.0.0.1:8765",
+        "openerPresent": false,
+        "navigationType": "navigate",
+        "memory": null,
+        "session": "2",
+        "local": "light"
+      },
+      "events": [],
+      "screenshot": "10-b-after-closing-a.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 91536,
+      "sha256": "cdf116137d8bb904ebda53373210be48f12bf2099a9b7862bcf8bb3482d58f7e",
+      "screenshotSavedAt": "2026-12-16T11:35:55.095Z"
+    },
+    {
+      "step": "11-c-new-after-closing-a-b",
+      "tab": "C",
+      "snapshot": {
+        "action": "page-load",
+        "at": "2026-12-16T11:36:27.345Z",
+        "origin": "http://127.0.0.1:8765",
+        "openerPresent": false,
+        "navigationType": "navigate",
+        "memory": null,
+        "session": null,
+        "local": "light"
+      },
+      "events": [],
+      "screenshot": "11-c-new-after-closing-a-b.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 92805,
+      "sha256": "a2187787af7cde86d37dbd337a6178d9787bdc0263a21b7038849deeb8cfa252",
+      "screenshotSavedAt": "2026-12-16T11:36:27.794Z"
+    },
+    {
+      "step": "12-b-restored-closed-tab",
+      "tab": "B restored",
+      "snapshot": {
+        "action": "page-load",
+        "at": "2026-12-16T11:36:32.921Z",
+        "origin": "http://127.0.0.1:8765",
+        "openerPresent": false,
+        "navigationType": "back_forward",
+        "memory": null,
+        "session": "2",
+        "local": "light"
+      },
+      "events": [],
+      "screenshot": "12-b-restored-closed-tab.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 94243,
+      "sha256": "370030fc7921973ae7cb266c276ae22df406e28087795ec4b0e061d1d4f71e56",
+      "screenshotSavedAt": "2026-12-16T11:36:33.215Z"
+    },
+    {
+      "step": "13-browser-environment",
+      "tab": "B restored",
+      "snapshot": {
+        "action": "page-load",
+        "at": "2026-12-16T11:36:32.921Z",
+        "origin": "http://127.0.0.1:8765",
+        "openerPresent": false,
+        "navigationType": "back_forward",
+        "memory": null,
+        "session": "2",
+        "local": "light"
+      },
+      "events": [],
+      "screenshot": "13-browser-environment.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 85780,
+      "sha256": "46e84ac3560712652b65a5a7e4178141edd435b2164c822ee5fffa47409a63b0",
+      "screenshotSavedAt": "2026-12-16T11:36:50.981Z"
+    }
+  ],
+  "timestampNote": "snapshot.at is the ISO UTC time displayed by the page when values were read. screenshotSavedAt is the file-save time, not an exact capture boundary.",
+  "browserProfile": "Existing normal Chrome profile; extensions remained enabled",
+  "browserUiLanguage": "zh-TW; all visible page labels in the saved screenshots are English",
+  "pageLanguage": "en",
+  "zoom": "90% for readability; no performance timings measured",
+  "startingState": "Existing localStorage theme was light; session and memory were null. The test overwrote only the two demo keys using the seed button. Reset was not used.",
+  "codeChanges": "Added an English HTML page and English status labels. Both HTML versions use the same storage-demo.js and keys. Storage operations are unchanged.",
+  "notTested": [
+    "Full browser restart",
+    "Private browsing",
+    "Other browsers",
+    "Duplicating tabs",
+    "New tab with opener",
+    "Other origins",
+    "Storage quota or blocked storage",
+    "Reset button",
+    "Backend or database persistence"
+  ],
+  "environmentFile": "environment.json",
+  "sourceFiles": [
+    {
+      "file": "source/index.en.html",
+      "sha256": "27437e07ec317f332685b69878bfe604724fbf86eb0a6c357495dfe9badbd17f"
+    },
+    {
+      "file": "source/storage-demo.js",
+      "sha256": "a742bb7e642795487fabd46a2dc562764ff6ba906aa50baac3a164f52bcf082d"
+    },
+    {
+      "file": "source/server.js",
+      "sha256": "c668b36eccd55552b949de82755552b8d69426a6c87b6368423caf99afdca89d"
+    }
+  ]
+}

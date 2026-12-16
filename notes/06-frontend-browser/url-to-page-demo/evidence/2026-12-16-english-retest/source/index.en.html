@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A14 Page loading experiment</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <h1>A14 Page loading experiment</h1>
+    <p>HTML provides the heading and an empty list. JavaScript then fetches orders. The API waits 300 ms on purpose so we can compare load with the order update.</p>
+    <img src="preview.svg" width="560" height="96" alt="HTML, CSS, JavaScript and API experiment labels">
+    <p id="status" role="status">HTML content is present. Waiting for JavaScript.</p>
+    <ul id="orders"></ul>
+    <button id="save" disabled>Save this load record</button>
+    <h2>Times from navigation start (ms)</h2>
+    <table><thead><tr><th>Resource</th><th>Initiator</th><th>Protocol</th><th>Start</th><th>First byte</th><th>Response end</th><th>Response end minus start</th></tr></thead><tbody id="timings"></tbody></table>
+    <h2>Navigation and application milestones</h2>
+    <pre id="milestones">Waiting for load to finish.</pre>
+    <details><summary>Environment and measurement scope</summary><pre id="environment"></pre></details>
+  </main>
+</body>
+</html>

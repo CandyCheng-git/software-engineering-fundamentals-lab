@@ -1,5 +1,7 @@
 # Quick Review
 
+This table reminds me of the conditions behind each answer. The detailed notes hold the examples and records used to check them.
+
 | ID | Topic | Key point |
 | --- | --- | --- |
 | A01 | Requirements | Define inputs, outputs, assumptions, and boundaries. A rate is not a fee; identify the amount it applies to. |
@@ -12,17 +14,20 @@
 | A08 | [SQL joins](notes/04-database/A08-sql-joins.md) | `INNER JOIN` keeps matching pairs; `LEFT JOIN` keeps every left-side row. Find unmatched customers with `LEFT JOIN` and `IS NULL` on the right-side non-null primary key. |
 | A09 | Event loop | Finish synchronous code, then queued Promise microtasks, then eligible timer callbacks. |
 | A10 | [async / await and errors](notes/05-javascript/A10-async-await.md) | Use sequential awaits when the next step needs the first result. `Promise.all` waits for independent operations; one rejection rejects the aggregate without cancelling the others. `allSettled` waits for every outcome. |
-| A11 | Storage | State: page memory. sessionStorage: tab session. localStorage: across sessions, subject to browser policy. API calls transport data. |
-| A12 | [N+1 queries](notes/04-database/A12-n-plus-one-queries.md) | One query for N orders, then one per customer read, gives 1 + N queries. Django `select_related` joins single-valued relations; `prefetch_related` batches related data, including multi-valued relations. |
-| A13 | Frontend performance | Pagination reduces fetched data. Lazy loading delays resources. Virtualisation reduces rendered rows. Measure the bottleneck first. |
-| A14 | URL to page | Typical fresh HTTPS flow: DNS → TCP/TLS → HTTP → HTML/CSS/JS → layout → paint. HTTP/3 uses QUIC. |
+| A11 | [Storage](notes/06-frontend-browser/A11-storage.md) | Reload lost page memory but retained sessionStorage. Fresh tabs had separate sessions; localStorage was shared. Restoring a closed tab brought its old session back in this Chrome run. The whole browser was not restarted. |
+| A12 | [N+1 queries](notes/04-database/A12-n-plus-one-queries.md) | Count the loop's related reads: three orders produced 1 + 3 queries. select_related and prefetch_related reduced counts to 1 and 2 in these examples, with the same data. Query latency was not compared. |
+| A13 | [Frontend performance](notes/06-frontend-browser/A13-frontend-performance.md) | Client pagination reduced DOM/layout work but kept the full download. API pagination reduced this response size. Virtualisation reduced DOM rows while still fetching all data. Paint and FPS were not measured. |
+| A14 | [URL to page](notes/06-frontend-browser/A14-url-to-page.md) | Requests can overlap; load does not mean application data or DOM updates are complete. Local HTTP/1.1, earlier public h2 and later IANA h3 were observed. SSL overlaps connection time. Local event origins aligned; HTTPS HAR/Timing values still differ. |
 | A15 | Debugging 403 | Read the service error; check identity, permissions, and path. A 403 alone does not rule out credential problems. |
 
-Worked examples and run commands are linked in the [README](README.md). Coverage and priorities are tracked in the [roadmap](ROADMAP.md).
+See the [README](README.md) for run commands and the [roadmap](ROADMAP.md) for evidence and remaining work.
 
-## Still to expand
+## Still to work through
 
-- HTTP status scenarios and a worked 403 investigation.
-- Storage lifetimes, frontend performance, and the URL-to-page flow.
+- HTTP status scenarios and a full 403 example.
+- A11: browser restart, private browsing, other browsers, opener/duplicate-tab behaviour and storage failures.
+- A12: broader datasets and relationships, SQL inspection and actual query latency.
+- A13: paint, continuous-scroll FPS, memory, slow-network/CPU comparisons, lazy loading and accessibility. Comparison-time devicePixelRatio was not captured.
+- A14: controlled cache tests, packet and rendering traces, and the unexplained HTTPS HAR/Timing difference.
 
 References: [Python Decimal](https://docs.python.org/3/library/decimal.html), [HTTP status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status), [SQL joins](https://www.postgresql.org/docs/current/queries-table-expressions.html#QUERIES-JOIN), [JavaScript execution](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model).

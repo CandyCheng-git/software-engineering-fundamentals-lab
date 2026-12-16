@@ -1,0 +1,73 @@
+{
+  "localReloadRequestedAtUtc": "2026-12-16T12:17:30.316Z",
+  "local": {
+    "networkFooter": {
+      "domContentLoadedMs": 529,
+      "loadMs": 555,
+      "finishMs": 854,
+      "filteredRequests": 5,
+      "totalRequests": 9
+    },
+    "htmlTiming": {
+      "queueingMs": 1.92,
+      "stalledMs": 7.03,
+      "requestSentMs": 0.56,
+      "waitingMs": 5.47,
+      "downloadMs": 0.86,
+      "totalMs": 15.84,
+      "networkRowTimeMs": 14
+    },
+    "screenshots": [
+      "01-local-network-waterfall.jpg",
+      "02-local-html-timing.jpg",
+      "03-local-api-timing.jpg",
+      "04-local-english-page.jpg",
+      "05-local-milestones.jpg"
+    ],
+    "apiTiming": {
+      "queuedAtMs": 530.14,
+      "startedAtMs": 531.9,
+      "queueingMs": 1.76,
+      "stalledMs": 0.88,
+      "requestSentMs": 0.35,
+      "waitingMs": 309.22,
+      "downloadMs": 13.95,
+      "totalMs": 326.17,
+      "networkRowTimeMs": 324
+    },
+    "resultFile": "local-results.json",
+    "originalResultFilename": "results-2026-12-16T12-23-21-229Z.json"
+  },
+  "https": {
+    "url": "https://www.iana.org/help/example-domains",
+    "navigationRequestedAtUtc": "2026-12-16T19:21:13.498Z",
+    "networkFooter": {
+      "domContentLoadedMs": 555,
+      "loadMs": 857,
+      "finishApproxMs": 1080,
+      "filteredRequests": 9,
+      "totalRequests": 13
+    },
+    "observedProtocol": "h3",
+    "allFilteredStatuses": 200,
+    "preparationNote": "example.com showed multilingual notice text; IANA English documentation page was selected for the recorded HTTPS run.",
+    "screenshots": [
+      "06-https-h3-waterfall.jpg",
+      "07-https-h3-timing.jpg",
+      "08-https-english-page.jpg"
+    ],
+    "timing": {
+      "queueingMs": 10.07,
+      "stalledMs": 5.17,
+      "dnsMs": 194.72,
+      "initialConnectionMs": 21.21,
+      "sslMs": 21.21,
+      "requestSentMs": 0.53,
+      "waitingMs": 17.68,
+      "downloadMs": 1.27,
+      "totalMs": 252.68,
+      "networkRowTimeMs": 243
+    },
+    "harFile": "https-iana.har"
+  }
+}
