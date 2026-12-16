@@ -11,7 +11,7 @@
 | A07 | Levy | Multiply the stated base by the levy rate, then add it to the other charges. |
 | A08 | [SQL joins](notes/04-database/A08-sql-joins.md) | `INNER JOIN` keeps matching pairs; `LEFT JOIN` keeps every left-side row. Find unmatched customers with `LEFT JOIN` and `IS NULL` on the right-side non-null primary key. |
 | A09 | Event loop | Finish synchronous code, then queued Promise microtasks, then eligible timer callbacks. |
-| A10 | async / await | `await` pauses its async function. Independent requests can use `Promise.all`; this is not parallel CPU execution. |
+| A10 | [async / await and errors](notes/05-javascript/A10-async-await.md) | Use sequential awaits when the next step needs the first result. `Promise.all` waits for independent operations; one rejection rejects the aggregate without cancelling the others. `allSettled` waits for every outcome. |
 | A11 | Storage | State: page memory. sessionStorage: tab session. localStorage: across sessions, subject to browser policy. API calls transport data. |
 | A12 | [N+1 queries](notes/04-database/A12-n-plus-one-queries.md) | One query for N orders, then one per customer read, gives 1 + N queries. Django `select_related` joins single-valued relations; `prefetch_related` batches related data, including multi-valued relations. |
 | A13 | Frontend performance | Pagination reduces fetched data. Lazy loading delays resources. Virtualisation reduces rendered rows. Measure the bottleneck first. |
@@ -23,6 +23,6 @@ Worked examples and run commands are linked in the [README](README.md). Coverage
 ## Still to expand
 
 - HTTP status scenarios and a worked 403 investigation.
-- Sequential awaits versus concurrent requests, storage lifetimes, frontend performance, and the URL-to-page flow.
+- Storage lifetimes, frontend performance, and the URL-to-page flow.
 
 References: [Python Decimal](https://docs.python.org/3/library/decimal.html), [HTTP status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status), [SQL joins](https://www.postgresql.org/docs/current/queries-table-expressions.html#QUERIES-JOIN), [JavaScript execution](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model).

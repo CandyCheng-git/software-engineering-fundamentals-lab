@@ -13,6 +13,7 @@ My notes and small examples from revisiting software engineering fundamentals. I
 | INNER JOIN, LEFT JOIN, and unmatched rows | [A08: SQL joins](notes/04-database/A08-sql-joins.md) | [sql_joins_examples.py](notes/04-database/sql_joins_examples.py) |
 | N+1 queries and relation loading | [A12: N+1 queries](notes/04-database/A12-n-plus-one-queries.md) | [n_plus_one_examples.py](notes/04-database/n_plus_one_examples.py) (Django) |
 | Event loop and async / await | [JavaScript delay exercise](notes/05-javascript/JAVASCRIPT_DELAY_EXERCISES.md) | [javascript_delay_exercises.js](notes/05-javascript/javascript_delay_exercises.js) |
+| A10: login, shopping, and async requests | [Sequential await, Promise.all, and errors](notes/05-javascript/A10-async-await.md) | [async_await_examples.js](notes/05-javascript/async_await_examples.js) |
 
 Run these examples from the repository root with Python 3 or Node.js; no extra packages are needed:
 
@@ -21,6 +22,7 @@ python notes/01-calculations/tax_exercises.py
 python notes/02-python-numbers/python_numbers_examples.py
 python notes/04-database/sql_joins_examples.py
 node notes/05-javascript/javascript_delay_exercises.js
+node notes/05-javascript/async_await_examples.js
 ```
 
 The N+1 example needs Python 3.12+ and Django 6.0.x. Its installation and run commands are in [A12](notes/04-database/A12-n-plus-one-queries.md#run-it).

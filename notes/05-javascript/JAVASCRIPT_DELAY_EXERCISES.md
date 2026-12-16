@@ -36,6 +36,8 @@ Output: **`1 → 4 → 3`**.
 
 For independent asynchronous operations, `Promise.all` can wait for them together. It does not automatically run CPU computations in parallel.
 
+Next: [A10: sequential await, Promise.all, and errors](A10-async-await.md), with number examples, login and shopping requests, and Mermaid diagrams.
+
 ## Run
 
 ```text
