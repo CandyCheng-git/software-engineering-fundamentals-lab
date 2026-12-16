@@ -6,6 +6,7 @@ Notes and small examples for reviewing software engineering fundamentals.
 
 | Topic | Notes | Runnable example |
 | --- | --- | --- |
+| Business requirements and RADIO | [Requirements checklist and template](notes/00-requirements/RADIO.md) | — |
 | Thresholds, caps, progressive rates, and levy | [Tax exercises and explanations](notes/01-calculations/TAX_EXERCISES.md) | [tax_exercises.py](notes/01-calculations/tax_exercises.py) |
 | Float precision and Decimal inputs | [Float precision](notes/02-python-numbers/A03-float-precision.md) | [python_numbers_examples.py](notes/02-python-numbers/python_numbers_examples.py) |
 | Rounding rules and tolerance comparisons | [Rounding](notes/02-python-numbers/A04-rounding.md) | Same Python numbers example |
