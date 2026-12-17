@@ -299,6 +299,8 @@ All eight are raw Chrome or DevTools window images, without cropping, annotation
 
 The bundle includes [local HAR](url-to-page-demo/evidence/2026-12-16-english-retest/local-network.har), [page JSON](url-to-page-demo/evidence/2026-12-16-english-retest/local-results.json), [HTTPS HAR](url-to-page-demo/evidence/2026-12-16-english-retest/https-iana.har), [UI readings](url-to-page-demo/evidence/2026-12-16-english-retest/ui-observations.json), [run record](url-to-page-demo/evidence/2026-12-16-english-retest/run-record.json) and [image hashes/timestamps](url-to-page-demo/evidence/2026-12-16-english-retest/screenshots.json). HARs contain the domain-filtered browser exports; sanitised HAR is not a packet capture and can omit sensitive headers.
 
+The IANA HAR is about 3.08 MB, so GitHub does not show an inline code preview. Use [View raw / download the original HAR](https://github.com/CandyCheng-git/software-engineering-fundamentals-lab/raw/refs/heads/main/notes/06-frontend-browser/url-to-page-demo/evidence/2026-12-16-english-retest/https-iana.har), then import it into DevTools Network to inspect it. The file is kept unchanged.
+
 Recorded source: [demo HTML](url-to-page-demo/evidence/2026-12-16-english-retest/source/index.en.html), [other original entry point](url-to-page-demo/evidence/2026-12-16-english-retest/source/index.html), [JS](url-to-page-demo/evidence/2026-12-16-english-retest/source/app.js), [server](url-to-page-demo/evidence/2026-12-16-english-retest/source/server.js), [CSS](url-to-page-demo/evidence/2026-12-16-english-retest/source/styles.css) and [SVG](url-to-page-demo/evidence/2026-12-16-english-retest/source/preview.svg). The demo HTML, JS, CSS and SVG match the local HAR response bodies byte for byte.
 
 ### Still untested

@@ -107,7 +107,7 @@ sequenceDiagram
     A->>D: Save cart
     D-->>A: Saved
     A-->>P: Confirmation
-    P->>P: Update UI; saving = false
+    P->>P: Update UI and set saving = false
 ```
 
 This shows a successful save. On failure, the page needs an error message and a `finally` step to stop loading; see [A10](../05-javascript/A10-async-await.md). A successful response means whatever that API promises, so I should not assume every API success confirms a database write.
